@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="130mm" viewBox="179 173 1160 838">
+<title>Beth Ball · BAYADA 20-year anniversary pendant</title>
+<desc>Front-view approval proof with gold trim, red ribbons, white backing and charcoal logo art.</desc>
+<defs>
+  <path id="outline" d="M214 520 Q216 491 271 479 Q251 434 332 420 Q317 397 343 366 Q330 319 366 278 Q398 244 417 282 Q445 266 459 298 Q459 325 480 327 Q507 274 569 269 Q613 215 649 232 Q678 245 660 300 Q706 295 727 316 Q748 291 783 298 Q840 293 909 298 Q946 289 968 320 Q986 293 1023 298 Q1062 294 1094 319 Q1123 292 1159 299 Q1181 302 1191 331 Q1230 326 1239 362 Q1246 392 1215 407 Q1235 444 1221 458 Q1213 471 1194 472 Q1211 516 1175 537 Q1214 556 1224 579 Q1226 596 1192 639 Q1216 683 1214 716 Q1260 720 1294 731 Q1314 739 1309 767 Q1304 790 1252 838 Q1277 875 1282 908 Q1288 932 1260 933 Q1203 919 1119 934 Q958 963 766 967 Q559 970 384 937 Q294 919 244 936 Q219 946 221 917 Q224 888 265 838 Q211 787 207 769 Q199 743 220 728 Q246 712 338 710 Q358 647 392 607 Q353 600 360 556 Q303 583 252 557 Q215 541 214 520Z"/>
+  <path id="years-ribbon" d="M714 575 Q809 545 962 538 Q1114 526 1189 579 L1151 627 L1176 704 Q1074 649 965 653 Q868 655 787 680 Q716 700 685 688 L714 641Z"/>
+  <path id="name-ribbon" d="M268 797 Q315 772 402 780 Q615 807 764 804 Q917 804 1087 784 Q1184 772 1249 802 L1224 843 L1260 909 Q1202 891 1113 908 Q948 944 762 946 Q548 946 396 914 Q308 890 246 911 L283 839Z"/>
+  <path id="heart" d="M0 83 C-12 74 -46 46 -50 25 C-55 -5 -20 -15 -4 5 L0 12 L4 5 C20 -15 55 -5 50 25 C46 46 12 74 0 83Z M-39 43 H-10 L-3 24 L5 61 L12 33 L19 43 H39"/>
+  <path id="values" d="M357 759 H1148"/>
+  <path id="name" d="M476 906 Q765 942 1041 900"/>
+<mask id="clear-holes" maskUnits="userSpaceOnUse" x="179" y="173" width="1160" height="838"><rect x="179" y="173" width="1160" height="838" fill="white"/><circle cx="479" cy="241" r="32.22"/><circle cx="1044" cy="241" r="32.22"/></mask>
+</defs>
+<g mask="url(#clear-holes)">
+<g fill="#c99128" fill-rule="evenodd">
+  <path d="M425 241a54 58 0 1 0 108 0a54 58 0 1 0 -108 0Z M447 241a32 32 0 1 1 64 0a32 32 0 1 1 -64 0Z"/>
+  <path d="M990 241a54 58 0 1 0 108 0a54 58 0 1 0 -108 0Z M1012 241a32 32 0 1 1 64 0a32 32 0 1 1 -64 0Z"/>
+</g>
+<use href="#outline" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#outline" fill="#faf8f3" stroke="#c99128" stroke-width="47" stroke-linejoin="round"/>
+<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#outline" fill="#faf8f3" stroke="#b61922" stroke-width="15" stroke-linejoin="round"/>
+<g fill="#343438" aria-label="BAYADA dove">
+  <path d="M256 518 C307 523 348 507 375 490 C411 467 433 443 460 430 C476 423 489 426 487 438 C485 452 469 462 450 463 C412 465 367 457 346 467 C339 471 343 477 354 475 C371 475 398 454 414 441 C425 432 437 426 443 431 C447 438 434 447 411 449 C378 451 344 440 323 448 C308 455 316 461 329 458 C337 456 343 452 348 447 C339 460 322 467 313 461 C305 455 312 445 323 442 C345 435 378 436 411 438 C430 440 442 436 440 432 C434 423 421 434 413 441 C391 460 367 485 347 485 C331 485 331 474 340 466 C354 451 399 457 447 455 C470 454 483 446 482 438 C480 431 468 433 460 437 C420 460 391 509 341 528 C314 538 279 535 256 518Z"/>
+  <path d="M390 294 C381 324 397 370 427 393 C459 417 496 407 510 385 C522 368 517 347 537 332 C552 319 569 322 579 332 C583 337 587 339 595 342 C583 345 573 353 570 364 C565 395 566 421 552 449 C536 484 504 498 454 499 C423 526 401 553 395 580 C377 566 414 520 453 481 C498 483 530 472 548 447 C563 425 559 396 558 374 C559 355 568 345 585 341 C573 337 570 329 556 329 C530 331 526 355 521 370 C512 401 487 416 458 413 C424 410 398 392 387 371 C375 347 372 316 390 294Z"/>
+  <path d="M435 315 C434 340 447 371 468 385 C481 395 496 397 510 385 C501 406 480 404 463 395 C439 383 422 343 432 319Z"/>
+  <path d="M373 370 C362 385 364 403 378 413 C387 403 397 403 407 406 C421 412 407 424 392 425 C371 427 355 417 355 401 C354 389 361 378 373 370Z M380 415 C394 423 408 418 409 413 C406 407 391 411 380 415Z" fill-rule="evenodd"/>
+  <circle cx="556" cy="344" r="5"/>
+  <path d="M584 375 C582 343 595 303 626 278 L629 280 C605 302 589 337 590 375Z M615 289 C615 274 626 264 642 258 C640 275 631 286 615 289Z M609 305 C619 295 627 291 639 295 C632 305 620 310 609 305Z M600 320 C609 313 620 312 629 318 C620 326 608 328 600 320Z M602 302 C593 295 594 281 601 271 C609 281 613 292 602 302Z M596 314 C585 314 578 303 581 291 C591 295 599 303 596 314Z"/>
+</g>
+<g fill="#b61922" fill-rule="evenodd" aria-label="BAYADA">
+  <path d="M630 333H676Q711 333 711 359Q711 376 693 382Q716 387 716 409Q716 440 679 440H630Z M649 349V375H674Q692 375 692 362Q692 349 674 349Z M649 392V423H679Q697 423 697 408Q697 392 679 392Z"/>
+  <path id="letter-a" d="M764 333H779L829 440H807L795 413H746L734 440H714Z M754 395H787L771 358Z"/>
+  <path d="M806 333H828L853 375L879 333H901L863 394V440H843V394Z"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#letter-a" transform="translate(162 0)"/>
+  <path d="M996 333H1038C1073 333 1095 353 1095 386S1073 440 1038 440H996Z M1016 350V423H1037C1060 423 1075 408 1075 386S1060 350 1037 350Z"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#letter-a" transform="translate(374 0)"/>
+</g>
+<text x="1185" y="384" fill="#343438" font-family="Liberation Sans" font-size="39">®</text>
+<text x="625" y="499" fill="#343438" font-family="DejaVu Sans" font-size="61" textLength="548" lengthAdjust="spacingAndGlyphs">Home Health Care</text>
+<g fill="#b61922" stroke="#c99128" stroke-linejoin="round">
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#years-ribbon" stroke-width="12"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#name-ribbon" stroke-width="13"/>
+</g>
+<g fill="#faf8f3" font-family="Liberation Serif" font-weight="bold">
+  <text x="777" y="635" font-size="108" letter-spacing="0"><tspan rotate="-11 -6 -2 4 10" dy="15 -14 -8 1 10">YEARS</tspan></text>
+  <text x="478" y="910" font-size="143" font-style="italic" textLength="558" lengthAdjust="spacingAndGlyphs">Beth Ball</text>
+</g>
+<g stroke="#faf8f3" fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#heart" transform="translate(389 812) scale(0.95)"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#heart" transform="translate(1131 812) scale(0.95)"/>
+</g>
+<g fill="#c99128" stroke="#a66d1a" stroke-width="2.5" stroke-linejoin="round" aria-label="20">
+  <path d="M427 582 C440 536 475 512 529 512 C574 512 601 532 595 563 C589 603 547 621 513 638 L469 661 H539 Q552 661 563 646 H582 L556 704 H382 C395 675 417 660 448 637 L497 601 C519 584 530 570 527 551 C525 541 515 535 503 538 C484 542 492 563 485 585Z"/>
+  <path fill-rule="evenodd" d="M682 514 C730 514 760 541 755 588 C748 653 712 709 654 709 C596 709 568 682 575 633 C583 574 622 514 682 514Z M679 536 C663 536 654 553 646 578 C635 612 623 657 632 676 C638 689 650 688 658 678 C677 653 695 590 697 557 C699 542 692 536 679 536Z"/>
+</g>
+<g fill="#b61922">
+  <path d="M247 749 L342 744 V753Z M1178 745 L1274 752 L1178 754Z"/>
+</g>
+<text x="359" y="759" fill="#343438" font-family="Liberation Serif" font-size="51" font-style="italic" font-weight="bold" textLength="787" lengthAdjust="spacingAndGlyphs">of Compassion. Excellence. Reliability.</text>
+<text x="1147" y="747" fill="#343438" font-family="Liberation Sans" font-size="23">®</text>
+</g>
+</svg>
