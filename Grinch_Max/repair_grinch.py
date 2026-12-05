@@ -186,10 +186,7 @@ def art(x, y, factor):
         ]
     )
     outline = u(p.buffer(0.8) for p in (left_ear, right_ear, head, antler))
-    # Join through the existing white border in the notch between the right heads.
-    join_points = [(-33, 8), (-23, 6), (-14, 5)]
-    link = stroke([(factor * a, factor * b) for a, b in join_points], 5.8)
-    mask = u([scale(outline, factor, factor, origin=(0, 0)).buffer(1.45), link])
+    mask = scale(outline, factor, factor, origin=(0, 0)).buffer(1.45)
     layers = [
         (2, outline),
         (5, antler),
@@ -212,7 +209,8 @@ def art(x, y, factor):
         (color, translate(scale(shape, factor, factor, origin=(0, 0)), x, y))
         for color, shape in layers
     ]
-    return translate(mask, x, y), [(1, translate(link, x, y)), *scaled_layers]
+    footprint = translate(mask, x, y)
+    return footprint, [(1, footprint), *scaled_layers]
 
 
 COLORS = {1: "#ffffff", 2: "#18171a", 3: "#a3c334", 4: "#c72d2e", 5: "#DFA64C"}
@@ -331,10 +329,20 @@ def prepared(parts_data):
         .simplify(0.013, preserve_topology=True),
         0.12,
     )
-    original_backing = backing
-    max_mask, max_layers = art(178.5, 92, factor=0.72)
+    max_mask, max_layers = art(168.5, 92, factor=0.72)
+    assert backing.intersection(max_mask).area > 20
+    original_perimeter = Polygon(backing.exterior)
+    joined = u([backing, max_mask])
+    assert isinstance(joined, Polygon)
+    # Close the pockets formed between Max and the two neighboring heads.
+    # Keep the original hanging hole and the cutouts above the heads.
+    retained_holes = [
+        ring
+        for ring in joined.interiors
+        if original_perimeter.covers(Polygon(ring).representative_point())
+    ]
     backing = clean(
-        u([backing, max_mask])
+        Polygon(joined.exterior, retained_holes)
         .buffer(0.028)
         .buffer(-0.028)
         .simplify(0.016, preserve_topology=True),
@@ -349,7 +357,7 @@ def prepared(parts_data):
             )
             if p.area:
                 layers.append((color, p))
-    layers += [(c, d(p, original_backing)) for c, p in max_layers]
+    layers.extend(max_layers)
     assigned = {}
     uncovered = backing
     for c, shape in reversed(layers):
