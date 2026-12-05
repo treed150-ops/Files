@@ -200,24 +200,27 @@ def design(name, number, year, diameter):
     # Flat ball. Stitches align to two concave seam arcs.
     ball = ellipse(32.3, 8.1, 15.55, 15.55, n=200)
     inks("Softball", ball, "Gold", .88)
+    digits = fit_text("#" + number, VARSITY, 18.1, 9.8, 32.55, 9.15, -12)
+    number_outline = outline(digits, .80)
     seams = []
+    stitches = []
     for cx, cy, begin, end, sign in [(36.8, 5.0, 145, 211, 1),
-                                     (28.0, 10.8, -36, 37, -1)]:
+                                     (28.45, 10.55, -36, 37, -1)]:
         radius = 16.35
         seam_points = [(cx+x, cy+y) for x, y in arc(radius, begin, end)]
-        seams.append(line(seam_points, .85))
-        for a in np.linspace(begin+2, end-3, 9):
+        seams.append(line(seam_points, .88))
+        for a in np.linspace(begin+5, end-5, 7):
             angle = radians(a)
             x, y = cx+radius*cos(angle), cy+radius*sin(angle)
             nx, ny = cos(angle), sin(angle)
             tx, ty = -ny*sign, nx*sign
-            seams.append(stroke(.88, (x-1.27*nx+.30*tx, y-1.27*ny+.30*ty),
+            stitches.append(stroke(.90, (x-1.16*nx+.30*tx, y-1.16*ny+.30*ty),
                                 ((x-.4*nx-.38*tx, y-.4*ny-.38*ty),
                                  (x+.5*nx-.35*tx, y+.5*ny-.35*ty),
-                                 (x+1.21*nx+.46*tx, y+1.21*ny+.46*ty))))
-    detail("Red curved softball stitching", "Red", union(*seams) ^ outline(ball, -.58))
-    digits = fit_text("#" + number, VARSITY, 18.1, 9.8, 32.55, 9.15, -12)
-    detail("Jersey number white outline", "White", outline(digits, .66))
+                                 (x+1.10*nx+.46*tx, y+1.10*ny+.46*ty))))
+    stitch_index = len(art)
+    detail("Red curved softball stitching", "Red", m.CrossSection())
+    detail("Jersey number white outline", "White", number_outline)
     detail("Jersey number #" + number, "Navy", digits, "Jersey number")
 
     # Diploma, folded bow and asymmetric ribbon tails.
@@ -245,8 +248,9 @@ def design(name, number, year, diameter):
                 (20.75, -42.6), ((11, -47), (-9.1, -47.3), (-21.4, -43.15)),
                 (-18.4, -31.0))
     inks("Graduation cap", cap, "Navy", 1.0)
-    cap_trim = stroke(1.08, (-17.0, -30.9), (-30.4, -26.2), (2.1, -15.0),
-                      (34.6, -25.5), (16.7, -32.1))
+    # Trace the complete mortarboard perimeter beneath the overlapping artwork.
+    cap_trim = line([(-30.4, -26.2), (2.1, -15.0), (34.6, -25.5),
+                     (2.1, -37.2), (-30.4, -26.2)], 1.12)
     detail("Gold mortarboard trim", "Gold", cap_trim)
     tassel = union(
         stroke(1.35, (3.8, -32.2), (24.6, -25.7),
@@ -265,7 +269,21 @@ def design(name, number, year, diameter):
     # Swashes extend from the name plaque as in the reference.
     if name.lower() == "brooke":
         brooke = outline(brooke, .17)
-    add("Brooke navy script backing", "Navy", outline(brooke, 1.63))
+    brooke_backing = outline(brooke, 1.63)
+    # Leave gold clearance around the white numerals, rim, and foreground name.
+    stitch_field = outline(ball, -.85) - outline(number_outline + brooke_backing, .42)
+    seam_paths = union(*seams) ^ stitch_field
+    clean_stitches = []
+    for stitch in stitches:
+        clipped = stitch ^ stitch_field
+        # Keep mostly intact stitches attached to their seam. A clipped tip
+        # can be shorter where it approaches the rim or the number keyline.
+        if clipped.area() >= .66 * stitch.area() and (clipped ^ seam_paths).area() > .30:
+            clean_stitches.append(clipped)
+    red = outline(outline(seam_paths + union(*clean_stitches), -.31), .31)
+    label, color, _, z, part = art[stitch_index]
+    art[stitch_index] = (label, color, red, z, part)
+    add("Brooke navy script backing", "Navy", brooke_backing)
     detail("Brooke script", "White", brooke, "Brooke")
 
     class_of = fit_text("Class of", SCRIPT, 31.5, 7.4, .8, -35.85, 2.3)
@@ -277,6 +295,32 @@ def design(name, number, year, diameter):
                        ((12.8, -59), (-9.4, -60.2), (-23.7, -54.0)))
     add("Year navy plaque", "Navy", year_panel + outline(date, 1.02))
     detail("Year gold lettering", "Gold", date, "Graduation year")
+
+    # Remove occlusion slivers only from the affected decorative paths. Each
+    # sliver reveals the existing layer below, preserving the solid footprint.
+    affected = {
+        "Gold mortarboard trim": .32,
+        "Red curved softball stitching": .35,
+        "Jersey number white outline": .25,
+        "Navy wing veins": .28,
+        "Glove 2 navy keyline": .25,
+        "Glove 2 white keyline": .22,
+        "Rolled white diploma navy keyline": .26,
+        "Rolled white diploma white keyline": .22,
+        "Navy inset border": .32,
+    }
+    covered = m.CrossSection()
+    pre_cleanup = union(*(g for _, _, g, _, _ in art))
+    for index in reversed(range(len(art))):
+        label, color, cross, z, part = art[index]
+        if label in affected:
+            fragments = (cross - covered).decompose()
+            discard = [g for g in fragments
+                       if outline(g, -affected[label]).is_empty()]
+            cross -= union(*discard)
+            art[index] = (label, color, cross, z, part)
+        covered += cross
+    art.insert(0, ("Backing at trimmed keylines", "White", pre_cleanup - covered, MID, "White"))
 
     scale = diameter/120
     hole = ellipse(0, eye_y*scale, 2.75, 2.75, n=160)
@@ -418,6 +462,7 @@ def main():
     parser.add_argument("--number", default="10")
     parser.add_argument("--year", default="2026")
     parser.add_argument("--diameter", type=float, default=120)
+    parser.add_argument("--final", action="store_true", help="Append _Final to export filenames.")
     parser.add_argument("--output", type=Path, default=HERE / "exports")
     args = parser.parse_args()
     if not args.name.strip() or not args.number.isdecimal() or len(args.number) > 2:
@@ -427,6 +472,8 @@ def main():
     out = args.output.resolve()
     out.mkdir(parents=True, exist_ok=True)
     stem = f"{args.name.strip().replace(' ', '_')}_Essex_Graduation_{args.year}"
+    if args.final:
+        stem += "_Final"
     art = design(args.name, args.number, args.year, args.diameter)
     footprint, raised, slabs = partition(art)
     parts = {p: solid(slabs[p]) for p in (*COLORS, "Brooke", "Jersey number", "Graduation year")}

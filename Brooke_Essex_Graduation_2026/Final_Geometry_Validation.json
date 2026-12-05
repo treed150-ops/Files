@@ -1,0 +1,96 @@
+{
+  "bounds_mm": [
+    -60.0,
+    -60.0,
+    0.0,
+    60.0,
+    71.05,
+    4.0
+  ],
+  "body_diameter_mm": 120,
+  "hole_diameter_mm": 5.5,
+  "openings_including_eyelet": 13,
+  "layer_intervals": [
+    {
+      "z_mm": [
+        0,
+        2.4
+      ],
+      "area_mm2": 10122.793
+    },
+    {
+      "z_mm": [
+        2.4,
+        3.2
+      ],
+      "area_mm2": 10122.793
+    },
+    {
+      "z_mm": [
+        3.2,
+        4.0
+      ],
+      "area_mm2": 3262.188
+    }
+  ],
+  "color_groups": [
+    "White",
+    "Navy",
+    "Gold",
+    "Red"
+  ],
+  "parts": {
+    "White": {
+      "triangles": 67240,
+      "closed_shells": 14
+    },
+    "Navy": {
+      "triangles": 52878,
+      "closed_shells": 42
+    },
+    "Gold": {
+      "triangles": 8768,
+      "closed_shells": 13
+    },
+    "Red": {
+      "triangles": 7096,
+      "closed_shells": 2
+    },
+    "Brooke": {
+      "triangles": 27472,
+      "closed_shells": 2
+    },
+    "Jersey number": {
+      "triangles": 816,
+      "closed_shells": 3
+    },
+    "Graduation year": {
+      "triangles": 2032,
+      "closed_shells": 4
+    },
+    "Single color": {
+      "triangles": 102496,
+      "closed_shells": 1
+    }
+  },
+  "structural_footprint_matches_working_project": true,
+  "minimum_eyelet_wall_mm": 3.249,
+  "slice": {
+    "bambu_studio_version": "02.09.02.62",
+    "layer_count": 25,
+    "layer_height_mm": 0.16,
+    "supports_used": false,
+    "warnings": [],
+    "filament_slots_deposited": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "small_supported_white_paths_mm2_estimated": [
+      0.14,
+      0.125
+    ],
+    "physical_print_performed": false
+  }
+}

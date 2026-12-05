@@ -39,3 +39,13 @@ Names use the included Playball glyph outlines, the school copy uses DejaVu Seri
 The geometry checks verify the 120 mm footprint, measured eyelet bore, one connected assembled solid, structural connectivity after 0.8 mm boundary erosion, watertight mesh topology, and full support and non-overlapping color coverage at all three Z intervals. The nominal seam and stitch widths are 0.85 mm and 0.88 mm. Curved endpoints and converging letter or illustration outlines taper below their nominal widths.
 
 Bambu Studio 2.9.2.62 opened and sliced the project as one object with seven parts, 25 layers, and four PLA filaments. The slice completed without plate warnings and generated no support toolpaths. `Toolpath_Check.png` overlays the extrusion paths at Z = 3.2 and 4.0 mm. The preview shows the school name, Brooke, Class of, #10, 2026, and the red softball stitches. The G-code was inspected without running a physical print. Dimensional tolerances, color appearance, and hanging strength have yet to be tested on hardware.
+
+## Final refinement
+
+Open `Brooke_Essex_Graduation_2026_Final.3mf` for the refined four-color project. The original project and its exports are retained. To regenerate the revised design from the current source, add `--final` to the personalization command.
+
+- Closed the mortarboard perimeter with a nominal 1.12 mm gold stroke. Brooke, the Class of backing, and the tassel cover the trim at their original overlaps.
+- Spaced the red stitches, kept clearance around the #10 and the ball rim, and widened the number's white keyline to 0.80 mm nominal.
+- Removed isolated slivers at the wing, glove, diploma and frame overlaps. The artwork's structural footprint and intentional openings match the working project.
+
+Bambu Studio sliced the Final project in 25 layers using the P2S 0.4 mm profile, Arachne, and all four colors, with no support toolpaths or plate warnings. The extrusion preview confirms the cap trim, softball stitching, and number keyline. Two small white paths remain at the Class of lettering and rim beside the ribbon, each backed by the lower layer. The eyelet's minimum modeled wall is 3.25 mm. Physical print quality and hanging strength have yet to be tested. See `Final_Toolpath_Check.png` and `Final_Geometry_Validation.json`.
