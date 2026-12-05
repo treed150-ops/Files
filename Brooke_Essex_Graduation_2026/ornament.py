@@ -92,8 +92,6 @@ def design(name, number, year, diameter):
     add("Navy inset border", "Navy", inset)
     add("White school banner", "White", crown-ellipse(0, 0, 40.2, 40.2, n=400))
     detail("Essex High School", "Navy", arched("Essex High School", 49.6, 7.7))
-    detail("Banner flourishes", "Navy", union(line(arc(44.2, 49, 66, 36), .83),
-                                              line(arc(44.2, 114, 131, 36), .83)))
 
     # The two sweeping upper wings and the smaller lower wing share the shoulder.
     wings = [
@@ -108,7 +106,6 @@ def design(name, number, year, diameter):
         inks(f"Wing {i}", wing, "White")
     veins = union(
         stroke(.92, (-26.4, 34.5), ((-18, 34.3), (-10.9, 28.3), (-5.7, 23))),
-        stroke(.84, (-19.5, 34.4), ((-16, 31.7), (-13.2, 29.4), (-12.2, 27.6))),
         stroke(.85, (-27, 30), ((-21, 29.5), (-16, 27.3), (-13, 26.2))),
         stroke(.92, (-34, 22.1), ((-24, 24.5), (-14, 22.6), (-6.3, 21.2))),
         stroke(.85, (-29.8, 19.2), ((-25, 21.1), (-20, 22.5), (-17, 22.5))),
