@@ -1,5 +1,7 @@
 # Max for the six-head Grinch ornament
 
+Open [Six_Grinch_Heads_with_Max.3mf](Six_Grinch_Heads_with_Max.3mf) as a project in Bambu Studio to print the full four-color ornament. Max is joined to the six heads by a continuous backing.
+
 Open `Max.3mf` as a standalone model. The three-color relief is approximately 42 × 47 × 4 mm. Assign white, black, and red to its parts if your slicer does not import the material assignments.
 
 To build the combined ornament locally, use Python 3.12 and your original `6_head_grinch(3).3mf`:
@@ -11,4 +13,4 @@ python repair_grinch.py '6_head_grinch(3).3mf' 'Six_Grinch_Heads_with_Max.3mf'
 
 Open the generated 3MF as a project in Bambu Studio. It keeps the source printer and filament presets. Check the filament mapping and slice the project before printing.
 
-The original ornament is *Personalized Grinch family Ornament 2–6 heads* by Sh^ts'N'Giggles3d. The generator requires the supplied edition with the “mom” label. The repository contains the standalone Max and the generator.
+The original ornament is *Personalized Grinch family Ornament 2–6 heads* by Sh^ts'N'Giggles3d. The generator requires the supplied edition with the “mom” label.
