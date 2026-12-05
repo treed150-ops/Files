@@ -30,7 +30,7 @@
         3.2,
         4.0
       ],
-      "area_mm2": 3333.783
+      "area_mm2": 3265.586
     }
   ],
   "color_groups": [
@@ -45,8 +45,8 @@
       "closed_shells": 15
     },
     "Navy": {
-      "triangles": 58762,
-      "closed_shells": 53
+      "triangles": 53982,
+      "closed_shells": 46
     },
     "Gold": {
       "triangles": 8680,
@@ -69,7 +69,7 @@
       "closed_shells": 4
     },
     "Single color": {
-      "triangles": 105880,
+      "triangles": 101066,
       "closed_shells": 1
     }
   },

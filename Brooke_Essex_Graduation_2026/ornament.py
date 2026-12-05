@@ -92,7 +92,6 @@ def design(name, number, year, diameter):
     add("Navy inset border", "Navy", inset)
     add("White school banner", "White", crown-ellipse(0, 0, 40.2, 40.2, n=400))
     detail("Essex High School", "Navy", arched("Essex High School", 49.6, 7.7))
-    detail("Vermont", "Navy", fit_text("Vermont", SERIF, 31, 5.5, 0, 43.75))
     detail("Banner flourishes", "Navy", union(line(arc(44.2, 49, 66, 36), .83),
                                               line(arc(44.2, 114, 131, 36), .83)))
 
