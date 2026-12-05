@@ -1,0 +1,226 @@
+{
+  "Snowman_Couple_Blank_Banner": {
+    "bounds_mm": [
+      -50.0,
+      -50.0,
+      50.0,
+      59.600000001490116
+    ],
+    "hanging_hole_mm": 6,
+    "base_thickness_mm": 1.8,
+    "max_z_mm": 3,
+    "negative_spaces_including_loop": 14,
+    "layer_intervals": [
+      {
+        "z_mm": [
+          0,
+          1.8
+        ],
+        "area_mm2": 7151.495
+      },
+      {
+        "z_mm": [
+          1.8,
+          2.28
+        ],
+        "area_mm2": 7151.495
+      },
+      {
+        "z_mm": [
+          2.28,
+          2.4
+        ],
+        "area_mm2": 6581.674
+      },
+      {
+        "z_mm": [
+          2.4,
+          2.52
+        ],
+        "area_mm2": 3299.212
+      },
+      {
+        "z_mm": [
+          2.52,
+          2.64
+        ],
+        "area_mm2": 2258.892
+      },
+      {
+        "z_mm": [
+          2.64,
+          2.76
+        ],
+        "area_mm2": 1867.76
+      },
+      {
+        "z_mm": [
+          2.76,
+          2.88
+        ],
+        "area_mm2": 1415.801
+      },
+      {
+        "z_mm": [
+          2.88,
+          3
+        ],
+        "area_mm2": 759.039
+      }
+    ],
+    "parts": {
+      "White": {
+        "triangles": 19256,
+        "closed_shells": 1,
+        "z_mm": [
+          0.0,
+          3.0
+        ]
+      },
+      "Black": {
+        "triangles": 4008,
+        "closed_shells": 9,
+        "z_mm": [
+          1.8,
+          3.0
+        ]
+      },
+      "Red": {
+        "triangles": 13882,
+        "closed_shells": 7,
+        "z_mm": [
+          1.8,
+          3.0
+        ]
+      },
+      "Green": {
+        "triangles": 2888,
+        "closed_shells": 3,
+        "z_mm": [
+          1.8,
+          2.88
+        ]
+      }
+    }
+  },
+  "Snowman_Couple_Customizable": {
+    "bounds_mm": [
+      -50.0,
+      -50.0,
+      50.0,
+      59.600000001490116
+    ],
+    "hanging_hole_mm": 6,
+    "base_thickness_mm": 1.8,
+    "max_z_mm": 3,
+    "negative_spaces_including_loop": 14,
+    "layer_intervals": [
+      {
+        "z_mm": [
+          0,
+          1.8
+        ],
+        "area_mm2": 7151.495
+      },
+      {
+        "z_mm": [
+          1.8,
+          2.28
+        ],
+        "area_mm2": 7151.495
+      },
+      {
+        "z_mm": [
+          2.28,
+          2.4
+        ],
+        "area_mm2": 6581.674
+      },
+      {
+        "z_mm": [
+          2.4,
+          2.52
+        ],
+        "area_mm2": 3734.009
+      },
+      {
+        "z_mm": [
+          2.52,
+          2.64
+        ],
+        "area_mm2": 2693.689
+      },
+      {
+        "z_mm": [
+          2.64,
+          2.76
+        ],
+        "area_mm2": 2302.557
+      },
+      {
+        "z_mm": [
+          2.76,
+          2.88
+        ],
+        "area_mm2": 1850.598
+      },
+      {
+        "z_mm": [
+          2.88,
+          3
+        ],
+        "area_mm2": 1193.836
+      }
+    ],
+    "parts": {
+      "White": {
+        "triangles": 19256,
+        "closed_shells": 1,
+        "z_mm": [
+          0.0,
+          3.0
+        ]
+      },
+      "Black": {
+        "triangles": 4008,
+        "closed_shells": 9,
+        "z_mm": [
+          1.8,
+          3.0
+        ]
+      },
+      "Red": {
+        "triangles": 13882,
+        "closed_shells": 7,
+        "z_mm": [
+          1.8,
+          3.0
+        ]
+      },
+      "Green": {
+        "triangles": 2888,
+        "closed_shells": 3,
+        "z_mm": [
+          1.8,
+          2.88
+        ]
+      },
+      "Names": {
+        "triangles": 12272,
+        "closed_shells": 5,
+        "z_mm": [
+          2.4,
+          3.0
+        ]
+      },
+      "Christmas": {
+        "triangles": 17152,
+        "closed_shells": 6,
+        "z_mm": [
+          2.4,
+          3.0
+        ]
+      }
+    }
+  }
+}
