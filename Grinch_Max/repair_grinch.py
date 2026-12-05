@@ -19,7 +19,7 @@ from matplotlib.patches import PathPatch
 from matplotlib.path import Path as PlotPath
 from PIL import Image
 from shapely import STRtree
-from shapely.affinity import translate
+from shapely.affinity import rotate, scale, translate
 from shapely.geometry import LineString, Polygon
 
 
@@ -95,8 +95,6 @@ def curve(start, *segments):
 
 
 def ellipse(x, y, rx, ry, angle=0):
-    from shapely.affinity import rotate, scale
-
     return rotate(scale(s.Point(x, y).buffer(1, quad_segs=24), rx, ry), angle)
 
 
@@ -104,7 +102,7 @@ def stroke(points, width):
     return LineString(points).buffer(width / 2, quad_segs=10)
 
 
-def art(x, y):
+def art(x, y, factor):
     left_ear = curve(
         (-10, 10),
         ((-22, 8), (-23, -6), (-18, -12)),
@@ -189,10 +187,10 @@ def art(x, y):
     )
     outline = u(p.buffer(0.8) for p in (left_ear, right_ear, head, antler))
     # Join through the existing white border in the notch between the right heads.
-    link = stroke([(-29, 8), (-23, 6), (-14, 5)], 5.8)
-    mask = u([outline.buffer(1.45), link])
+    join_points = [(-33, 8), (-23, 6), (-14, 5)]
+    link = stroke([(factor * a, factor * b) for a, b in join_points], 5.8)
+    mask = u([scale(outline, factor, factor, origin=(0, 0)).buffer(1.45), link])
     layers = [
-        (1, link),
         (2, outline),
         (5, antler),
         (5, head.buffer(0.03)),
@@ -210,7 +208,11 @@ def art(x, y):
         (5, nose.buffer(-0.63)),
         (2, linework),
     ]
-    return translate(mask, x, y), [(c, translate(p, x, y)) for c, p in layers]
+    scaled_layers = [
+        (color, translate(scale(shape, factor, factor, origin=(0, 0)), x, y))
+        for color, shape in layers
+    ]
+    return translate(mask, x, y), [(1, translate(link, x, y)), *scaled_layers]
 
 
 COLORS = {1: "#ffffff", 2: "#18171a", 3: "#a3c334", 4: "#c72d2e", 5: "#DFA64C"}
@@ -330,7 +332,7 @@ def prepared(parts_data):
         0.12,
     )
     original_backing = backing
-    max_mask, max_layers = art(183, 91)
+    max_mask, max_layers = art(178.5, 92, factor=0.72)
     backing = clean(
         u([backing, max_mask])
         .buffer(0.028)
@@ -347,13 +349,6 @@ def prepared(parts_data):
             )
             if p.area:
                 layers.append((color, p))
-    # The tilted text intersects the top layer. Set its footprint flush with the rest of the art.
-    for i, c, m in parts_data:
-        if i == 92:
-            tri = m.triangles[:, :, :2]
-            px = s.polygons(tri)
-            original_text = clean(u(px[s.area(px) > 1e-7]), 0.012)
-            layers.append((2, original_text))
     layers += [(c, d(p, original_backing)) for c, p in max_layers]
     assigned = {}
     uncovered = backing
