@@ -1,8 +1,8 @@
 # Max for the six-head Grinch ornament
 
-Open [Six_Grinch_Heads_with_Max.3mf](Six_Grinch_Heads_with_Max.3mf) as a project in Bambu Studio to print the full four-color ornament. Max is joined to the six heads by a continuous backing.
+Open [Six_Grinch_Heads_with_Max.3mf](Six_Grinch_Heads_with_Max.3mf) as a project in Bambu Studio to print the full ornament. The redrawn Max sits between the two rightmost heads and joins them through the backing. The project uses five colors, including golden tan for Max. For a four-slot AMS, map golden tan to the same spool as white.
 
-Open `Max.3mf` as a standalone model. The three-color relief is approximately 42 × 47 × 4 mm. Assign white, black, and red to its parts if your slicer does not import the material assignments.
+Open `Max.3mf` for the earlier standalone Max design. The three-color relief is approximately 42 × 47 × 4 mm. Assign white, black, and red to its parts if your slicer does not import the material assignments.
 
 To build the combined ornament locally, use Python 3.12 and your original `6_head_grinch(3).3mf`:
 

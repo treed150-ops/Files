@@ -105,86 +105,115 @@ def stroke(points, width):
 
 
 def art(x, y):
+    left_ear = curve(
+        (-10, 10),
+        ((-22, 8), (-23, -6), (-18, -12)),
+        ((-15, -16), (-14, -12), (-15, -7)),
+        ((-16, -1), (-16, 3), (-10, 5)),
+        ((-7, 7), (-8, 10), (-10, 10)),
+    )
+    right_ear = curve(
+        (11, 10),
+        ((20, 11), (23, 4), (20, -7)),
+        ((18, -13), (15, -12), (16, -7)),
+        ((17, -1), (14, 4), (10, 5)),
+        ((8, 7), (9, 10), (11, 10)),
+    )
     head = curve(
-        (-10, 6),
-        ((-10, 12), (-5, 15), (0, 14)),
-        ((7, 15), (11, 10), (10, 4)),
-        ((13, 1), (10, -6), (5, -7)),
-        ((1, -10), (-5, -8), (-8, -5)),
-        ((-11, -3), (-13, 2), (-10, 6)),
-    )
-    left = curve(
-        (-8, 12),
-        ((-13, 16), (-19, 11), (-18, 6)),
-        ((-17, 3), (-21, -3), (-17, -7)),
-        ((-12, -11), (-9, -5), (-9, 0)),
-        ((-8, 4), (-6, 10), (-8, 12)),
-    )
-    right = curve(
-        (8, 12),
-        ((15, 16), (19, 10), (18, 5)),
-        ((20, 0), (18, -7), (15, -8)),
-        ((11, -10), (9, -5), (9, -1)),
-        ((8, 4), (6, 10), (8, 12)),
+        (-11, 9),
+        ((-8, 13), (-8, 22), (-2, 24)),
+        ((2, 26), (6, 23), (8, 20)),
+        ((11, 17), (10, 12), (12, 11)),
+        ((17, 11), (20, 8), (18, 5)),
+        ((17, 1), (11, 0), (8, -4)),
+        ((5, -8), (3, -8), (3, -10)),
+        ((3, -12), (7, -12), (8, -14)),
+        ((3, -15), (-3, -15), (-7, -14)),
+        ((-6, -12), (-2, -12), (-2, -10)),
+        ((-3, -8), (-7, -6), (-10, -3)),
+        ((-13, 0), (-20, 0), (-18, 4)),
+        ((-17, 7), (-14, 8), (-11, 9)),
     )
     antler = curve(
-        (-1, 12),
-        ((-3, 16), (-4, 22), (-2, 26)),
-        ((-1, 29), (3, 28), (3, 26)),
-        ((2, 23), (2, 21), (3, 21)),
-        ((5, 21), (6, 24), (8, 24)),
-        ((11, 24), (11, 20), (8, 18)),
-        ((5, 17), (5, 14), (5, 12)),
-        ((3, 10), (1, 10), (-1, 12)),
+        (0, 23),
+        ((-5, 27), (-10, 28), (-15, 30)),
+        ((-19, 32), (-21, 34), (-19, 36)),
+        ((-17, 37), (-13, 34), (-10, 33)),
+        ((-8, 33), (-12, 39), (-9, 40)),
+        ((-7, 41), (-5, 37), (-3, 34)),
+        ((-1, 30), (1, 29), (3, 29)),
+        ((6, 30), (8, 33), (9, 36)),
+        ((10, 39), (13, 38), (12, 35)),
+        ((12, 32), (11, 31), (13, 32)),
+        ((16, 33), (20, 36), (21, 33)),
+        ((21, 30), (16, 29), (12, 28)),
+        ((9, 27), (6, 26), (4, 23)),
+        ((3, 22), (1, 22), (0, 23)),
     )
-    band = curve(
-        (-5, 13),
-        ((-2, 16), (4, 16), (7, 13)),
-        ((7, 12), (6, 11), (5, 11)),
-        ((1, 13), (-2, 12), (-4, 11)),
-        ((-5, 11), (-6, 12), (-5, 13)),
+    left_eye = curve(
+        (-9, 10),
+        ((-6, 10), (-4, 12), (-1, 13)),
+        ((-1, 9), (-2, 6), (-5, 6)),
+        ((-7, 6), (-8, 8), (-9, 10)),
     )
-    collar = curve(
-        (-8, -5),
-        ((-4, -7), (4, -9), (9, -5)),
-        ((11, -5), (11, -8), (8, -10)),
-        ((3, -13), (-3, -13), (-8, -10)),
-        ((-10, -8), (-10, -6), (-8, -5)),
+    right_eye = curve(
+        (1, 13),
+        ((4, 12), (7, 11), (9, 11)),
+        ((8, 8), (7, 6), (4, 6)),
+        ((2, 6), (1, 9), (1, 13)),
     )
-    tag = ellipse(1, -12, 2.25, 2.65)
-    link = stroke([(0, 25), (0, 34)], 5.4)
-    outlines = s.union_all(
-        [p.buffer(0.85) for p in [antler, head, left, right, collar, tag]]
+    muzzle = curve(
+        (-12, 4),
+        ((-8, 7), (-4, 4), (-1, 4)),
+        ((4, 5), (8, 8), (12, 6)),
+        ((14, 5), (13, 3), (11, 2)),
+        ((8, 0), (6, -4), (3, -5)),
+        ((-1, -7), (-4, -4), (-6, -2)),
+        ((-8, 1), (-10, 3), (-12, 4)),
     )
-    mask = s.union_all([outlines, link]).buffer(1.55)
-    face_details = s.union_all(
+    nose = curve(
+        (1, 1),
+        ((3, 3), (6, 4), (7, 2)),
+        ((8, 0), (5, -2), (3, -2)),
+        ((1, -2), (0, -1), (1, 1)),
+    )
+    linework = u(
         [
-            ellipse(-4.5, 6, 1.32, 2.05, -13),
-            ellipse(4.1, 6.4, 1.30, 2.05, 13),
-            ellipse(0.5, 1.2, 3.0, 1.69),
-            stroke([(0.5, 0), (0.5, -2), (-0.4, -3), (-2, -3.3)], 0.75),
-            stroke([(0.5, -2), (1.6, -3), (3, -3), (4.1, -2.2)], 0.75),
+            stroke([(-10, 11), (-6, 14), (-2, 17)], 0.85),
+            stroke([(1, 18), (4, 15), (8, 14)], 0.85),
+            stroke([(-2, 22), (-5, 21), (-7, 19)], 0.7),
+            stroke([(2, 23), (5, 21), (6, 19)], 0.7),
+            stroke([(-14, 4), (-12, 5), (-10, 5)], 0.75),
+            stroke([(12, 7), (14, 7), (15, 6)], 0.75),
         ]
     )
+    outline = u(p.buffer(0.8) for p in (left_ear, right_ear, head, antler))
+    # Join through the existing white border in the notch between the right heads.
+    link = stroke([(-29, 8), (-23, 6), (-14, 5)], 5.8)
+    mask = u([outline.buffer(1.45), link])
     layers = [
         (1, link),
-        (2, outlines),
-        (1, antler),
-        (1, head),
-        (2, left),
-        (2, right),
-        (4, band),
-        (4, collar),
-        (2, tag.buffer(0.67)),
-        (1, tag),
-        (2, face_details),
-        (1, ellipse(-4.8, 6.75, 0.42, 0.5)),
-        (1, ellipse(3.8, 7.15, 0.42, 0.5)),
+        (2, outline),
+        (5, antler),
+        (5, head.buffer(0.03)),
+        (2, head.boundary.buffer(0.55)),
+        (2, left_eye.buffer(0.55)),
+        (2, right_eye.buffer(0.55)),
+        (1, left_eye),
+        (1, right_eye),
+        (2, intersection(left_eye, ellipse(-4.7, 10, 2.4, 3.2))),
+        (2, intersection(right_eye, ellipse(4.6, 10.5, 2.3, 3.1))),
+        (2, muzzle.boundary.buffer(0.5)),
+        (5, muzzle),
+        (2, muzzle.boundary.buffer(0.48)),
+        (2, nose),
+        (5, nose.buffer(-0.63)),
+        (2, linework),
     ]
     return translate(mask, x, y), [(c, translate(p, x, y)) for c, p in layers]
 
 
-COLORS = {1: "#ffffff", 2: "#18171a", 3: "#a3c334", 4: "#c72d2e"}
+COLORS = {1: "#ffffff", 2: "#18171a", 3: "#a3c334", 4: "#c72d2e", 5: "#DFA64C"}
 
 
 def draw(ax, g, color):
@@ -301,7 +330,7 @@ def prepared(parts_data):
         0.12,
     )
     original_backing = backing
-    max_mask, max_layers = art(114, 16)
+    max_mask, max_layers = art(183, 91)
     backing = clean(
         u([backing, max_mask])
         .buffer(0.028)
@@ -325,10 +354,7 @@ def prepared(parts_data):
             px = s.polygons(tri)
             original_text = clean(u(px[s.area(px) > 1e-7]), 0.012)
             layers.append((2, original_text))
-    layers += [
-        (c, d(p, original_backing) if j == 0 else p)
-        for j, (c, p) in enumerate(max_layers)
-    ]
+    layers += [(c, d(p, original_backing)) for c, p in max_layers]
     assigned = {}
     uncovered = backing
     for c, shape in reversed(layers):
@@ -344,7 +370,7 @@ def prepared(parts_data):
     assigned.setdefault(1, []).append(uncovered)
     # Return tiny decorative fragments to the white face instead of creating unprintable shells.
     regions = {}
-    for c in (2, 3, 4):
+    for c in (2, 3, 4, 5):
         combined = u(assigned[c])
         regions[c] = u(p for p in polys(combined) if p.area >= 0.04)
     regions[1] = d(backing, u(regions.values()))
@@ -360,7 +386,7 @@ def prepared(parts_data):
 
 def snap(backing, regions):
     backing = s.set_precision(backing, 0.01)
-    color_shapes = [s.set_precision(regions[c], 0.01) for c in (2, 3, 4)]
+    color_shapes = [s.set_precision(regions[c], 0.01) for c in (2, 3, 4, 5)]
     network = s.union_all(
         [backing.boundary, *[g.boundary for g in color_shapes]], grid_size=0.01
     )
@@ -368,12 +394,15 @@ def snap(backing, regions):
     inside = [p for p in cells if backing.covers(p.representative_point())]
     print("cells", len(inside), flush=True)
     index = STRtree(inside)
-    buckets = {c: [] for c in range(1, 5)}
+    buckets = {c: [] for c in range(1, 6)}
     colors = []
     for p in inside:
         pt = p.representative_point()
         colors.append(
-            max((c for c, g in zip((2, 3, 4), color_shapes) if g.covers(pt)), default=1)
+            max(
+                (c for c, g in zip((2, 3, 4, 5), color_shapes) if g.covers(pt)),
+                default=1,
+            )
         )
     for i, p in enumerate(inside):
         color = colors[i]
@@ -400,9 +429,81 @@ def snap(backing, regions):
 
 CORE = "http://schemas.microsoft.com/3dmanufacturing/core/2015/02"
 BAMBU = "http://schemas.bambulab.com/package/2021"
-NAME = "Six Grinch Heads with Max"
-SLOTS = ["White", "Black", "Green", "Red"]
-HEX = ["#FFFFFFFF", "#050506FF", "#A3C334FF", "#C72D2EFF"]
+NAME = "Six Grinch Heads with Max on the Right"
+SLOTS = ["White", "Black", "Green", "Red", "Golden tan"]
+HEX = ["#FFFFFFFF", "#050506FF", "#A3C334FF", "#C72D2EFF", "#DFA64CFF"]
+
+FILAMENT_SETTINGS = [
+    "activate_air_filtration",
+    "additional_cooling_fan_speed",
+    "chamber_temperatures",
+    "close_fan_the_first_x_layers",
+    "complete_print_exhaust_fan_speed",
+    "cool_plate_temp",
+    "cool_plate_temp_initial_layer",
+    "default_filament_colour",
+    "during_print_exhaust_fan_speed",
+    "enable_overhang_bridge_fan",
+    "enable_pressure_advance",
+    "eng_plate_temp",
+    "eng_plate_temp_initial_layer",
+    "fan_cooling_layer_time",
+    "fan_max_speed",
+    "fan_min_speed",
+    "filament_cost",
+    "filament_density",
+    "filament_deretraction_speed",
+    "filament_diameter",
+    "filament_end_gcode",
+    "filament_flow_ratio",
+    "filament_ids",
+    "filament_is_support",
+    "filament_long_retractions_when_cut",
+    "filament_max_volumetric_speed",
+    "filament_minimal_purge_on_wipe_tower",
+    "filament_retract_before_wipe",
+    "filament_retract_restart_extra",
+    "filament_retract_when_changing_layer",
+    "filament_retraction_distances_when_cut",
+    "filament_retraction_length",
+    "filament_retraction_minimum_travel",
+    "filament_retraction_speed",
+    "filament_scarf_gap",
+    "filament_scarf_height",
+    "filament_scarf_length",
+    "filament_scarf_seam_type",
+    "filament_settings_id",
+    "filament_shrink",
+    "filament_soluble",
+    "filament_start_gcode",
+    "filament_type",
+    "filament_vendor",
+    "filament_wipe",
+    "filament_wipe_distance",
+    "filament_z_hop",
+    "filament_z_hop_types",
+    "full_fan_speed_layer",
+    "hot_plate_temp",
+    "hot_plate_temp_initial_layer",
+    "nozzle_temperature",
+    "nozzle_temperature_initial_layer",
+    "nozzle_temperature_range_high",
+    "nozzle_temperature_range_low",
+    "overhang_fan_speed",
+    "overhang_fan_threshold",
+    "overhang_threshold_participating_cooling",
+    "pressure_advance",
+    "reduce_fan_stop_start_freq",
+    "required_nozzle_HRC",
+    "slow_down_for_layer_cooling",
+    "slow_down_layer_time",
+    "slow_down_min_speed",
+    "supertack_plate_temp",
+    "supertack_plate_temp_initial_layer",
+    "temperature_vitrification",
+    "textured_plate_temp",
+    "textured_plate_temp_initial_layer",
+]
 
 
 def make_project(z, path, backing, regions, preview):
@@ -426,14 +527,14 @@ def make_project(z, path, backing, regions, preview):
     for label, hexcode in zip(SLOTS, HEX, strict=True):
         E.SubElement(materials, "base", name=label, displaycolor=hexcode)
     config = E.Element("config")
-    parent = E.SubElement(config, "object", id="6")
+    parent = E.SubElement(config, "object", id="7")
     E.SubElement(parent, "metadata", key="name", value=NAME)
     E.SubElement(parent, "metadata", key="extruder", value="1")
     xmin, ymin, xmax, ymax = backing.bounds
     plate_offset = [128 - (xmin + xmax) / 2, 128 - (ymin + ymax) / 2, 0]
     geometry = [
         (1, backing, 0, "White backing"),
-        *((c, regions[c], 3, SLOTS[c - 1] + " face layer") for c in range(1, 5)),
+        *((c, regions[c], 3, SLOTS[c - 1] + " face layer") for c in range(1, 6)),
     ]
     for identifier, (color, shape, zlo, label) in enumerate(geometry, 1):
         print("extruding", label, len(list(polys(shape))), flush=True)
@@ -462,12 +563,12 @@ def make_project(z, path, backing, regions, preview):
         part = E.SubElement(parent, "part", id=str(identifier), subtype="normal_part")
         E.SubElement(part, "metadata", key="name", value=label)
         E.SubElement(part, "metadata", key="extruder", value=str(color))
-    group = E.SubElement(resources, "object", id="6", type="model", name=NAME)
+    group = E.SubElement(resources, "object", id="7", type="model", name=NAME)
     components = E.SubElement(group, "components")
-    for identifier in range(1, 6):
+    for identifier in range(1, 7):
         E.SubElement(components, "component", objectid=str(identifier))
     build = E.SubElement(root, "build")
-    E.SubElement(build, "item", objectid="6", printable="1")
+    E.SubElement(build, "item", objectid="7", printable="1")
     plate = E.SubElement(config, "plate")
     for k, v in [
         ("plater_id", "1"),
@@ -477,13 +578,13 @@ def make_project(z, path, backing, regions, preview):
     ]:
         E.SubElement(plate, "metadata", key=k, value=v)
     instance = E.SubElement(plate, "model_instance")
-    for k, v in [("object_id", "6"), ("instance_id", "0"), ("identify_id", "1111")]:
+    for k, v in [("object_id", "7"), ("instance_id", "0"), ("identify_id", "1111")]:
         E.SubElement(instance, "metadata", key=k, value=v)
     assemble = E.SubElement(config, "assemble")
     E.SubElement(
         assemble,
         "assemble_item",
-        object_id="6",
+        object_id="7",
         instance_id="0",
         transform="1 0 0 0 1 0 0 0 1 0 0 0",
         offset="0 0 0",
@@ -504,6 +605,22 @@ def make_project(z, path, backing, regions, preview):
     buf = io.BytesIO()
     im.save(buf, format="PNG")
     settings = json.loads(z.read("Metadata/project_settings.config"))
+    # The source has four copies of the same PLA preset. Add a matching fifth
+    # preset for Max and extend the per-filament purge settings.
+    for key in FILAMENT_SETTINGS:
+        settings[key].append(settings[key][0])
+    settings["filament_colour"].append("#DFA64C")
+    old_matrix = settings["flush_volumes_matrix"]
+    settings["flush_volumes_matrix"] = [
+        old_matrix[row * 4 + column]
+        if row < 4 and column < 4
+        else "0"
+        if row == column
+        else "280"
+        for row in range(5)
+        for column in range(5)
+    ]
+    settings["flush_volumes_vector"].extend(settings["flush_volumes_vector"][:2])
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as out:
         for name, element in [
             ("3D/3dmodel.model", root),
@@ -538,7 +655,7 @@ def main():
     with zipfile.ZipFile(args.source) as source:
         backing, regions = snap(*prepared(list(parts(source))))
         preview = io.BytesIO()
-        render([(regions[c], COLORS[c]) for c in range(1, 5)], preview)
+        render([(regions[c], COLORS[c]) for c in range(1, 6)], preview)
         preview.seek(0)
         make_project(source, args.output, backing, regions, preview)
 
