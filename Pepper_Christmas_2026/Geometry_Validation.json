@@ -1,0 +1,302 @@
+{
+  "width_mm": 100.0,
+  "height_including_loop_mm": 106.4,
+  "thickness_mm": 5.5,
+  "combined_volume_mm3": 27882.08793,
+  "sum_of_parts_mm3": 27882.08793,
+  "connected_shells": 1,
+  "indexed_parts": {
+    "White_Base": {
+      "filament": "White",
+      "triangles": 3872,
+      "volume_mm3": 19828.23773
+    },
+    "White_Snow_Details": {
+      "filament": "White",
+      "triangles": 9112,
+      "volume_mm3": 276.91508
+    },
+    "White_Nameplate": {
+      "filament": "White",
+      "triangles": 872,
+      "volume_mm3": 805.92128
+    },
+    "Pepper_White_Fur": {
+      "filament": "White",
+      "triangles": 22728,
+      "volume_mm3": 1452.5143
+    },
+    "Pepper_Black_Fur": {
+      "filament": "Black",
+      "triangles": 37974,
+      "volume_mm3": 2428.2326
+    },
+    "Pepper_Eyes_And_Nose": {
+      "filament": "Black",
+      "triangles": 5662,
+      "volume_mm3": 657.32802
+    },
+    "Pepper_Paws": {
+      "filament": "White",
+      "triangles": 6988,
+      "volume_mm3": 481.91933
+    },
+    "Black_Name_Text": {
+      "filament": "Black",
+      "triangles": 6696,
+      "volume_mm3": 101.51234
+    },
+    "Black_Christmas_2026_Text": {
+      "filament": "Black",
+      "triangles": 12116,
+      "volume_mm3": 69.6064
+    },
+    "Black_Paw_Prints": {
+      "filament": "Black",
+      "triangles": 1624,
+      "volume_mm3": 31.39201
+    },
+    "Red_Outer_Border": {
+      "filament": "Red",
+      "triangles": 5632,
+      "volume_mm3": 535.70043
+    },
+    "Red_Bow": {
+      "filament": "Red",
+      "triangles": 4448,
+      "volume_mm3": 764.80477
+    },
+    "Red_Nameplate_Border": {
+      "filament": "Red",
+      "triangles": 1876,
+      "volume_mm3": 232.69465
+    },
+    "Red_Holly_Berries": {
+      "filament": "Red",
+      "triangles": 716,
+      "volume_mm3": 23.14883
+    },
+    "Green_Christmas_Trees": {
+      "filament": "Green",
+      "triangles": 12004,
+      "volume_mm3": 156.29444
+    },
+    "Green_Holly_Leaves": {
+      "filament": "Green",
+      "triangles": 1588,
+      "volume_mm3": 35.86572
+    }
+  },
+  "loop": {
+    "hole_mm": 4.5,
+    "nominal_crown_wall_mm": 2.75,
+    "verified_annular_wall_at_least_mm": 2.5
+  },
+  "model_section_checks": {
+    "section_count": 46,
+    "max_unsupported_area_mm2": 8.9e-07
+  },
+  "layer_height_mm": 0.12,
+  "indexed_mesh_checks": {
+    "White_Base": {
+      "triangles": 3872,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "White_Snow_Details": {
+      "triangles": 9112,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "White_Nameplate": {
+      "triangles": 872,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Pepper_White_Fur": {
+      "triangles": 22728,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Pepper_Black_Fur": {
+      "triangles": 37974,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Pepper_Eyes_And_Nose": {
+      "triangles": 5662,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Pepper_Paws": {
+      "triangles": 6988,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Black_Name_Text": {
+      "triangles": 6696,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Black_Christmas_2026_Text": {
+      "triangles": 12116,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Black_Paw_Prints": {
+      "triangles": 1624,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Red_Outer_Border": {
+      "triangles": 5632,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Red_Bow": {
+      "triangles": 4448,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Red_Nameplate_Border": {
+      "triangles": 1876,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Red_Holly_Berries": {
+      "triangles": 716,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Green_Christmas_Trees": {
+      "triangles": 12004,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "Green_Holly_Leaves": {
+      "triangles": 1588,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    }
+  },
+  "stl_mesh_checks": {
+    "Pepper_Christmas_2026.stl": {
+      "triangles": 104876,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_1_White.stl": {
+      "triangles": 42670,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_2_Black.stl": {
+      "triangles": 62864,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_3_Red.stl": {
+      "triangles": 12488,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_4_Green.stl": {
+      "triangles": 13592,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    }
+  },
+  "bambu_studio_validation": {
+    "version": "2.9.2.62",
+    "printer": "Bambu Lab P2S 0.4 nozzle",
+    "loaded_objects": 1,
+    "selectable_mesh_parts": 16,
+    "layers": 46,
+    "layer_height_mm": 0.12,
+    "layer_filament_changes": 45,
+    "result": "success",
+    "plate_warning": "",
+    "support_toolpath_count": 0,
+    "material_usage_including_purge_and_tower_g": 53.98,
+    "estimated_total_seconds": 11906,
+    "filaments": [
+      {
+        "slot": 1,
+        "hex": "#F6F3E9",
+        "material": "PLA"
+      },
+      {
+        "slot": 2,
+        "hex": "#111116",
+        "material": "PLA"
+      },
+      {
+        "slot": 3,
+        "hex": "#BF142F",
+        "material": "PLA"
+      },
+      {
+        "slot": 4,
+        "hex": "#135A38",
+        "material": "PLA"
+      }
+    ],
+    "project_sha256": "6b4916abf2167e2fe7d758e380a9d76aa61e23fb3ec8cd7550e534c6cdd61499",
+    "physical_print_tested": false
+  },
+  "lettering_width_check": {
+    "test": "Inward 0.425 mm offset at mid-letter relief height. The visible outline includes tapered details.",
+    "Pepper": {
+      "connected_components": 3,
+      "components_with_0.85_mm_core": 3,
+      "outline_area_preserved_by_round_opening_percent": 98.4
+    },
+    "Christmas 2026": {
+      "connected_components": 7,
+      "components_with_0.85_mm_core": 7,
+      "outline_area_preserved_by_round_opening_percent": 89.7
+    }
+  }
+}
