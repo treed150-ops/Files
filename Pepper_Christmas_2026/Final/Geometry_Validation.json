@@ -1,0 +1,293 @@
+{
+  "source_svg_sha256": "b40c56c788b4191dd898b83d17bbb868c1434be43339383809ebf92b831f86fe",
+  "dimensions_mm": [
+    100.0,
+    108.57886,
+    4.0
+  ],
+  "flat_base_mm": 2.4,
+  "layers_checked": 50,
+  "maximum_unsupported_section_area_mm2": 2.2897876561511765e-07,
+  "color_column_overlap_mm2": -6.595652518236031e-08,
+  "total_volume_mm3": 27097.199536211498,
+  "color_sum_volume_mm3": 27097.19953610281,
+  "combined_shell_count": 1,
+  "minimum_hanging_wall_mm": 4.215414838896449,
+  "surface_heights_mm": [
+    2.4,
+    2.8,
+    3.04,
+    3.2,
+    3.6,
+    4.0
+  ],
+  "colors": [
+    "White",
+    "Black",
+    "Red",
+    "Green"
+  ],
+  "indexed_mesh_checks": {
+    "AMS_1_White": {
+      "triangles": 72956,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_2_Black": {
+      "triangles": 98658,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_3_Red": {
+      "triangles": 23996,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_4_Green": {
+      "triangles": 12228,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    }
+  },
+  "stl_mesh_checks": {
+    "Pepper_Christmas_2026_Final.stl": {
+      "triangles": 99950,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_1_White.stl": {
+      "triangles": 72956,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_2_Black.stl": {
+      "triangles": 98658,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_3_Red.stl": {
+      "triangles": 23996,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    },
+    "AMS_4_Green.stl": {
+      "triangles": 12228,
+      "unpaired_or_nonmanifold_edges": 0,
+      "inconsistent_edge_orientation": 0,
+      "zero_area_faces": 0,
+      "duplicate_faces": 0
+    }
+  },
+  "mesh_slice_checks": [
+    {
+      "z_mm": 3.96,
+      "color_overlap_mm2": 9.180143933917861e-08,
+      "unsupported_area_mm2": 0.0
+    },
+    {
+      "z_mm": 3.56,
+      "color_overlap_mm2": 5.6808858062140644e-08,
+      "unsupported_area_mm2": 1.4419093102846503e-07
+    },
+    {
+      "z_mm": 3.16,
+      "color_overlap_mm2": 7.248081601574086e-07,
+      "unsupported_area_mm2": 2.651296397981895e-07
+    },
+    {
+      "z_mm": 3.0,
+      "color_overlap_mm2": 3.2672915040166117e-06,
+      "unsupported_area_mm2": 9.902933946481784e-07
+    },
+    {
+      "z_mm": 2.76,
+      "color_overlap_mm2": 3.977696906076744e-06,
+      "unsupported_area_mm2": 1.1055941497584154e-06
+    },
+    {
+      "z_mm": 2.36,
+      "color_overlap_mm2": 0,
+      "unsupported_area_mm2": 1.9143127502618817e-07
+    },
+    {
+      "z_mm": 0.04,
+      "color_overlap_mm2": 0,
+      "unsupported_area_mm2": 2.62189668254198e-07
+    }
+  ],
+  "visible_color_symmetric_difference_mm2": {
+    "White": 0.0017742757040165313,
+    "Black": 0.0026588191288570706,
+    "Red": 0.0010424255003361749,
+    "Green": 0.0002961243542376757
+  },
+  "silhouette_symmetric_difference_mm2": 0.00030146103270081714,
+  "bambu_studio_validation": {
+    "version": "2.9.2.62",
+    "printer": "Bambu Lab P2S 0.2 nozzle",
+    "assembled_build_objects": 1,
+    "selectable_color_volumes": 4,
+    "layer_height_mm": 0.08,
+    "slice_return_code": 0,
+    "slice_success_message": "Success.",
+    "plate_warning": "",
+    "supports_used": false,
+    "print_lies_within_plate": true,
+    "estimated_total_seconds": 31590,
+    "filament_changes": 38,
+    "estimated_filament_g": 35.64,
+    "filaments": [
+      {
+        "slot": 1,
+        "color": "#FFFFFF",
+        "nozzle_mm": 0.2
+      },
+      {
+        "slot": 2,
+        "color": "#0F0F10",
+        "nozzle_mm": 0.2
+      },
+      {
+        "slot": 3,
+        "color": "#E00016",
+        "nozzle_mm": 0.2
+      },
+      {
+        "slot": 4,
+        "color": "#003F16",
+        "nozzle_mm": 0.2
+      }
+    ],
+    "arachne_wall_direction_diagnostic_count": 14,
+    "project_sha256": "412dba5001609fb7a6a234a03c4c75a95838b7590b5a5eec635a77c7806e052a",
+    "physical_print_tested": false
+  },
+  "toolpath_audit": {
+    "layer_count": 50,
+    "no_support_extrusions": true,
+    "actual_extrusion_roles": {
+      "Inner wall": 392142,
+      "Outer wall": 641166,
+      "Bottom surface": 1373,
+      "Internal solid infill": 189071,
+      "Sparse infill": 772283,
+      "Bridge": 14325,
+      "Floating vertical shell": 14603,
+      "Top surface": 9235,
+      "Gap infill": 3500
+    },
+    "color_layer_pairs": 88,
+    "minimum_reported_line_width_mm_by_slot": {
+      "1": 0.0400937,
+      "2": 0.0336896,
+      "3": 0.0417641,
+      "4": 0.0434372
+    },
+    "small_feature_checks": [
+      {
+        "region": "AMS_1_White_005",
+        "contains_0_45mm_disk": true,
+        "visible_matching_toolpath_pixels": 162
+      },
+      {
+        "region": "AMS_1_White_006",
+        "contains_0_45mm_disk": true,
+        "visible_matching_toolpath_pixels": 394
+      },
+      {
+        "region": "AMS_1_White_019",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 29
+      },
+      {
+        "region": "AMS_1_White_020",
+        "contains_0_45mm_disk": true,
+        "visible_matching_toolpath_pixels": 170
+      },
+      {
+        "region": "AMS_1_White_021",
+        "contains_0_45mm_disk": true,
+        "visible_matching_toolpath_pixels": 465
+      },
+      {
+        "region": "AMS_1_White_023",
+        "contains_0_45mm_disk": true,
+        "visible_matching_toolpath_pixels": 1443
+      },
+      {
+        "region": "AMS_1_White_032",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 51
+      },
+      {
+        "region": "AMS_2_Black_006",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 91
+      },
+      {
+        "region": "AMS_2_Black_036",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 28
+      },
+      {
+        "region": "AMS_2_Black_039",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 34
+      },
+      {
+        "region": "AMS_2_Black_040",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 34
+      },
+      {
+        "region": "AMS_2_Black_043",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 20
+      },
+      {
+        "region": "AMS_2_Black_058",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 49
+      },
+      {
+        "region": "AMS_2_Black_071",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 40
+      },
+      {
+        "region": "AMS_2_Black_072",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 43
+      },
+      {
+        "region": "AMS_4_Green_003",
+        "contains_0_45mm_disk": false,
+        "visible_matching_toolpath_pixels": 24
+      }
+    ]
+  },
+  "approved_sub_0_45mm_isolated_accents": 11,
+  "approved_sub_0_45mm_isolated_accents_with_matching_toolpath": 11,
+  "extra_artwork_simplification_in_3d_conversion": false,
+  "printable_detail_note": "The 0.45 mm core is a conservative target. The approved small shapes are retained. Matching toolpaths are present for all eleven sub-target components.",
+  "lettering_area_retained_by_0_60mm_round_opening_percent": {
+    "Pepper": 98.88,
+    "Christmas 2026": 93.2
+  }
+}
