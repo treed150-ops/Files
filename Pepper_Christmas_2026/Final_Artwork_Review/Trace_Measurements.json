@@ -1,0 +1,36 @@
+{
+  "source_sha256": "f73f5e307f6b919fd2a280e60e20c19db36df800293305a90521eb24aa419a50",
+  "source_size_px": [
+    1254,
+    1254
+  ],
+  "vector_viewbox_px": [
+    1254,
+    1264
+  ],
+  "pixel_scale_mm": 0.08665511265164645,
+  "main_diameter_mm": 100.0,
+  "fitted_circle_px": [
+    622.3710033814532,
+    679.9000827272891,
+    575.7006271633581
+  ],
+  "target_hole_diameter_mm": 4.5,
+  "traced_hole_equivalent_diameter_mm": 4.4998,
+  "minimum_loop_wall_mm": 4.2154,
+  "source_opening_diameter_mm_estimate": 4.9548,
+  "restored_bottom_rows": 7,
+  "cleanup_reassigned_pixels": 4351,
+  "svg_component_count": {
+    "AMS_1_White": 45,
+    "AMS_2_Black": 103,
+    "AMS_3_Red": 12,
+    "AMS_4_Green": 10
+  },
+  "lettering_area_retained_by_0_60mm_round_opening_percent": {
+    "Pepper": 98.88,
+    "Christmas 2026": 93.2
+  },
+  "svg_coverage_valid": true,
+  "svg_render_and_png_match_percent": 99.814
+}
