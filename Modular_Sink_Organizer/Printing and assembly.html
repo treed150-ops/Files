@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printing and assembly · Modular kitchen sink organizer</title>
+<style>
+body{margin:0;background:#edf2f5;color:#223541;font:16px/1.55 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:32px}section{margin:22px 0;padding:24px;border-radius:12px;background:white}
+h1{line-height:1.1}h2{margin-top:0}img{display:block;width:100%;border-radius:8px}
+li+li{margin-top:.45em}a{color:#185a82}pre{overflow:auto;padding:12px;background:#edf2f5}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #d7e1e7;padding:7px 9px}
+@media print{body{background:white}main{padding:0}section{break-inside:avoid;padding:12px}}
+</style>
+<main>
+<h1>Modular kitchen sink organizer</h1>
+<p>Print and assembly instructions for the approved 386 × 130 mm layout.</p>
+<img src="Assembly render.png" alt="Assembled production CAD showing the dishcloth bar, Dawn cradle, sponge basket and two open brush compartments">
+<section>
+<h2>Print the parts</h2>
+<p>Open <a href="P2S PETG - seven plates.3mf">the seven-plate project</a> in Bambu Studio using the Bambu Lab P2S 0.4 mm nozzle, Generic PETG, textured PEI and 0.20 mm layers. The plates are arranged with the basins floor-down, the grates face-down, the bar and posts on their sides, and all wet compartments upright. The project was sliced with four perimeters and supports disabled.</p>
+<p>Start with the tolerance coupon and one locating key from plate 7. The slots run from 0.20 to 0.30 to 0.40 mm clearance per side, from left to right along the long edge. The key should enter the middle slot by hand and lift without binding. Adjust <code>clearance</code> in the source and rebuild if needed. Use the same material and process for the test and the organizer.</p>
+<table>
+<thead><tr><th>Plate</th><th>Parts</th></tr></thead>
+<tbody>
+<tr><td>1–2</td><td>Left and right basins, one per plate</td></tr>
+<tr><td>3–4</td><td>Left and right grates, one per plate</td></tr>
+<tr><td>5</td><td>One dishcloth bar and two mirrored posts</td></tr>
+<tr><td>6</td><td>Dawn cradle, sponge basket and combined scrubber/straw holder</td></tr>
+<tr><td>7</td><td>Plug, optional spout, tolerance coupon, eight feet, two seam clips and six locating keys</td></tr>
+</tbody>
+</table>
+<p>For a 0.6 mm nozzle, select the matching P2S profile and re-slice. Inspect the 5 mm drainage openings, vent roofs and keyed fit features in the layer preview. The supplied project was verified at 0.4 mm.</p>
+</section>
+<section>
+<h2>Assemble</h2>
+<img src="Exploded assembly.png" alt="Exploded production CAD showing the clips, feet, grates, locating keys, posts and compartments">
+<ol>
+<li>Press four feet into the blind sockets on the underside of each basin. Place the shorter basin on the left with its drain pointing toward the sink. The feet raise the tray 4 mm.</li>
+<li>Bring the basin walls together at the center seam. Slip one U-shaped clip over the paired walls near the front and the other near the rear. Keep the two basins level on the counter so the clips line up.</li>
+<li>Drop in both grates with the stiffening ribs down and the finger recesses toward the back. The seam cutouts face the clips. Check that the grates sit level on the basin ledges.</li>
+<li>Hold the bar with its print flat facing down. Insert each end into the matching post with both sockets facing inward. Lower both post legs together into the keyed holes on the left grate.</li>
+<li>Drop the six square keys into the right grate, one pair per module. Lower the Dawn cradle with its C opening toward the front, then the sponge basket with its vents toward the front, then the brush unit with the narrow pocket on the far right. Each module must sit flat and lift vertically for cleaning.</li>
+<li>Fit the left drain plug or push the optional outlet spout into the same opening. With the spout fitted, position its outlet over the sink. Use removable thin silicone packing around the plug's tapered stem if the printed fit needs a seal. Leak-test both basins and the fitted plug or spout over the sink before leaving the organizer on the counter.</li>
+</ol>
+<p>For cleaning, remove the three wet modules and lift the grates by the rear finger recesses. Remove the seam clips to lift and empty the right basin. The left outlet serves the left basin only. The basins are independent, so the center seam has no wet joint.</p>
+</section>
+<section>
+<h2>Dimensions and fit</h2>
+<p>The tray footprint is 386 × 130 mm. The fitted plug projects about 2.9 mm to the left. The optional spout projects about 43 mm. The tray rim is 18 mm high above the feet, the bar center is 160 mm above the grate, and the clear hanging span is 110 mm. The largest printed part measures 244 × 130 mm.</p>
+<p>The cradle seat is nominally Ø65 mm and has about 17 mm of retaining height above the ribs. The scrubber compartment has a 75 × 65 mm opening with rounded corners and about 105 mm of height above the ribs. The straw pocket has a 20 × 25 mm opening. Measure the actual Dawn cap, bottle shoulder and brush head before committing to plate 6. The CAD fit uses the supplied preliminary dimensions.</p>
+<p><a href="Sink organizer - approval preview.html">Dimensioned top, front and right-side views</a> · <a href="Part dimensions.csv">Part dimensions and quantities</a> · <a href="Adjustable dimensions.csv">Parameter table</a></p>
+</section>
+<section>
+<h2>Editable source</h2>
+<p>Edit the dimension block at the top of <a href="Organizer CAD.mjs">Organizer CAD.mjs</a>. Dimensions are in millimetres except <code>slopeDeg</code> and the unitless <code>cradleShapePower</code>. Set both <code>capWidth</code> and <code>capDepth</code> for an elliptical cap seat. Increasing <code>cradleShapePower</code> above 2 makes the seat squarer. Review the station coordinates and plate footprints when changing footprint dimensions.</p>
+<p>Use Node.js 22.15 or later. Run these commands in the folder containing the source. The optional third argument points to the installed Bambu Studio BBL preset directory. Omitting it regenerates the STLs, the assembled 3MF and the tables.</p>
+<pre>npm install manifold-3d@3.3.2
+node "Organizer CAD.mjs" rebuilt "C:/Program Files/Bambu Studio/resources/profiles/BBL"</pre>
+</section>
+<section>
+<h2>Verification</h2>
+<p>All 16 unique STL solids passed closed-edge and winding checks. The assembled CAD was checked for part interference and aligned drainage paths. Bambu Studio 02.09.02.65 sliced all seven plates on the P2S profile with no plate warnings. Printed water retention, the drain seal, fit with the actual bottle and brush, and stability under a wet cloth require a physical check.</p>
+</section>
+</main>

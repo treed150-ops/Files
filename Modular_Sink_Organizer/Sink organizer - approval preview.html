@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modular sink organizer · Approval preview</title>
+<style>
+body{margin:0;background:#e9edf0;color:#202b34;font:16px/1.5 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:32px}h1{line-height:1.1;margin:.15em 0}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.1em;color:#345971}section{background:white;border-radius:14px;padding:24px;margin:20px 0;break-inside:avoid}h2{margin:0 0 12px}svg{width:100%;height:auto;display:block}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px;border-bottom:1px solid #d9e0e5}svg text{font:13px system-ui,sans-serif;fill:#233948}button{padding:8px 14px;margin:0 8px 8px 0}button[aria-pressed=true]{background:#345971;color:white}small{font-size:14px}@media print{body{background:white}main{padding:0}section{padding:12px}button{display:none}}
+</style>
+<main>
+<p class="eyebrow">LAYOUT APPROVAL · PRELIMINARY · MILLIMETRES</p>
+<h1>Modular kitchen sink organizer</h1>
+<p>The 386 × 130 mm candidate keeps the dishcloth bar, Dawn cradle, sponge basket, scrubber cup and straw-brush pocket in the requested order. The 320 mm target is 38 mm short even before outer walls and gaps.</p>
+<section>
+<h2>Assembly render</h2>
+<button id="assembled" aria-pressed="true">Assembled</button><button id="exploded" aria-pressed="false">Exploded</button>
+<svg id="render" viewBox="0 0 930 530" role="img" aria-label="Isometric render of proposed sink organizer"></svg>
+<small>Preliminary geometry. The large brush cup has a continuous front wall and an open top. The narrow pocket shares the cup’s right wall.</small>
+</section>
+<section>
+<h2>Dimensioned layout</h2>
+<svg id="drawing" viewBox="0 0 930 530" role="img" aria-label="Dimensioned top, front and right views in millimetres"></svg>
+<small>The tray rim is 18 mm tall above 4 mm feet. The grate top is 22 mm above the counter. The bar centerline is 160 mm above the grate, and the rounded post tops reach approximately 196 mm above the counter.</small>
+</section>
+<section>
+<h2>Fit and drainage decisions</h2>
+<table><thead><tr><th>Feature</th><th>Preliminary size or decision</th></tr></thead><tbody>
+<tr><td>Dishcloth station</td><td>110 clear span + two 11 mm posts = 132. One removable Ø14 bar. Front-mounted posts with reinforced keyed feet.</td></tr>
+<tr><td>Dawn cradle</td><td>Ø65 inside, Ø71 outside, 22 high, approximately 35 front opening. Adjustable seat profile, drain openings and raised cap ribs.</td></tr>
+<tr><td>Sponge basket</td><td>45 × 75 clear opening, 65 high, 3 mm walls. Approximately 5 mm rounded vertical vents, bottom slots and raised ribs.</td></tr>
+<tr><td>Scrubber and straw module</td><td>75 × 65 and 20 × 25 clear openings, both 110 high. A 3 mm shared wall gives a 104 mm outside width. Bottom drains, raised scrubber ribs and small rear vents.</td></tr>
+<tr><td>Tray and grate split</td><td>142 mm left and 244 mm right, each 130 mm deep. Two independently sealed basins with external removable keys. Each basin slopes approximately 2° toward its own left wall. The right basin empties by lifting it out. The optional spout and plug serve the left basin.</td></tr>
+<tr><td>Grate and connections</td><td>4 mm grate, 5 mm rounded slots, at least 4 mm between slots, underside ribs and finger recesses. Lift-out modules use locating keys with 0.30 mm nominal clearance per side.</td></tr>
+<tr><td>P2S footprint</td><td>Largest nominal footprint is 244 × 130 mm against a 250 × 250 mm usable area. Slicing, part clearances, water retention and physical fit remain to be verified at production stage.</td></tr>
+</tbody></table>
+<p>For fit confirmation, measure the cap’s widest width and depth and its height from the dispensing face to the bottle shoulder. Measure the brush head at its widest points, including the bristles, and its height in the intended upright orientation.</p>
+</section>
+</main>
+<script>
+const render=document.querySelector('#render'), drawing=document.querySelector('#drawing');
+const points=(p)=>p.map(q=>q.join(',')).join(' ');
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+function renderView(explode){
+ render.setAttribute('viewBox',explode?'0 -70 930 600':'0 0 930 530');
+ const project=([x,y,z])=>[114+1.78*x+.84*y,389+.23*x-.69*y-1.46*z];
+ let out='<ellipse cx="474" cy="447" rx="392" ry="39" fill="#e2e8ec"/>';
+ const palette=['#73808b','#a7b1ba','#53616d','#909da8'];
+ const face=(p,fill,stroke='#586671')=>{out+='<polygon points="'+points(p.map(project))+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width=".48" stroke-linejoin="round"/>';};
+ const flat=(p,z,c)=>face(p.map(([x,y])=>[x,y,z]),c);
+ function rounded(x,y,w,d,r){return [ [x+w-r,y+r,-90],[x+w-r,y+d-r,0],[x+r,y+d-r,90],[x+r,y+r,180] ].flatMap(([cx,cy,a])=>seq(6,i=>{const t=(a+i*18)*Math.PI/180;return [cx+r*Math.cos(t),cy+r*Math.sin(t)];}));}
+ function wall(a,b,lo,hi,c){face([[...a,lo],[...b,lo],[...b,hi],[...a,hi]],c);}
+ function solid(p,lo,hi){
+   p.forEach((a,i)=>{const b=p[(i+1)%p.length];if((b[0]-a[0])+.43*(b[1]-a[1])>0)wall(a,b,lo,hi,palette[0]);});
+   flat(p,hi,palette[1]);
+ }
+ function rim(p,q,lo,hi,cuts=[]){
+   p.forEach((a,i)=>{const j=(i+1)%p.length;if(cuts.includes(i))return;const b=p[j];if((b[0]-a[0])+.43*(b[1]-a[1])<=0)wall(q[j],q[i],lo,hi,palette[2]);});
+   p.forEach((a,i)=>{const j=(i+1)%p.length;if(cuts.includes(i))return;const b=p[j];if((b[0]-a[0])+.43*(b[1]-a[1])>0)wall(a,b,lo,hi,palette[0]);});
+   p.forEach((a,i)=>{const j=(i+1)%p.length;if(cuts.includes(i)){if(!cuts.includes((i+p.length-1)%p.length))wall(a,q[i],lo,hi,palette[3]);if(!cuts.includes(j))wall(q[j],p[j],lo,hi,palette[3]);return;}flat([a,p[j],q[j],q[i]],hi,palette[1]);});
+ }
+ const z=explode?80:22, gz=explode?46:22;
+ for (const [x,w] of [[0,142],[142,244]]){
+  for(const fx of [x+7,x+w-22])solid(rounded(fx,7,15,15,3),0,5);
+  solid(rounded(x,0,w,130,10),4,7);
+  if(explode)rim(rounded(x,0,w,130,10),rounded(x+3,3,w-6,124,7),7,22);
+  solid(rounded(x+3,3,w-6,124,7),gz-4,gz);
+  for(let y=12;y<119;y+=10)for(let u=x+8;u<x+w-19;u+=43){
+    const span=Math.min(34,x+w-8-u);if(span>=12)flat(rounded(u,y,span,5,2.5),gz+.01,'#34424e');
+  }
+  if(!explode)rim(rounded(x,0,w,130,10),rounded(x+3,3,w-6,124,7),7,22);
+ }
+ function post(x){const p=rounded(x,23,11,21,4);
+  solid(rounded(x-1,20,13,27,4),z,z+9);
+  solid(p,z+8,z+163);
+  for(let i=0;i<7;i++){const a=i*Math.PI/14,b=(i+1)*Math.PI/14;
+   solid(rounded(x,23+7*(1-Math.cos(b)),11,21-14*(1-Math.cos(b)),Math.min(4,3.5*Math.cos(a)+.4)),z+163+11*Math.sin(a),z+163+11*Math.sin(b));}
+ }
+ post(126);
+ const barZ=z+160+(explode?40:0);
+ for(let i=0;i<12;i++){const a=Math.PI*2*i/12,b=Math.PI*2*(i+1)/12;
+  face([[11,33.5+7*Math.cos(a),barZ+7*Math.sin(a)],[132,33.5+7*Math.cos(a),barZ+7*Math.sin(a)],[132,33.5+7*Math.cos(b),barZ+7*Math.sin(b)],[11,33.5+7*Math.cos(b),barZ+7*Math.sin(b)]],Math.sin((a+b)/2)>0?'#a4b0ba':'#687580');}
+ post(5);
+ const circle=r=>seq(48,i=>{const a=i*Math.PI/24;return [182.5+r*Math.cos(a),64+r*Math.sin(a)];});
+ solid(circle(35.5),z,z+3);
+ for(const offset of [-16,0,16]){
+   flat(rounded(177,61+offset,11,5,2.5),z+3.02,'#34424e');
+   solid(rounded(165,65+offset,30,3,1.5),z+3,z+5);
+ }
+ rim(circle(35.5),circle(32.5),z+3,z+22,[32,33,34,35,36,37,38,39]);
+ function cup(x,y,w,d,h,vents){
+   solid(rounded(x,y,w,d,6),z,z+3);
+   for(let i=0;i<4;i++)flat(rounded(x+8+i*(w-16)/4,y+9,4,d-18,2),z+3.01,'#34424e');
+   rim(rounded(x,y,w,d,6),rounded(x+3,y+3,w-6,d-6,3),z+3,z+h);
+   if(vents)for(let i=0;i<4;i++){const u=x+9+i*9;const v=z+10;
+    const a=project([u,y,v]),b=project([u,y,v+39]);
+    out+='<path d="M'+a.join(' ')+' L'+b.join(' ')+'" stroke="#34424e" stroke-width="8" stroke-linecap="round"/>';}
+ }
+ cup(354,39,26,31,110,false);
+ cup(276,39,81,71,110,false);
+ cup(222,19,51,81,65,true);
+ render.innerHTML=out;
+}
+function dimensioned(){
+ let s='<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#345971"/></marker></defs>';
+ const line=(x1,y1,x2,y2,arrows=false)=>{s+='<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="#54778a" '+(arrows?'marker-start="url(#arrow)" marker-end="url(#arrow)"':'')+'/>';};
+ const label=(x,y,t,a='middle')=>{s+='<text x="'+x+'" y="'+y+'" text-anchor="'+a+'">'+t+'</text>';};
+ const rect=(x,y,w,h,r=5,f='#e1e7ec')=>{s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+f+'" stroke="#506573"/>';};
+ const dim=(x,y,u,v,t)=>{line(x,y,u,v,true);label((x+u)/2+(x===u?8:0),(y+v)/2-6,t,x===u?'start':'middle');};
+ const k=1.6, X=x=>45+k*x, Y=y=>65+k*y, G=480, H=z=>G-z*.98;
+ label(45,21,'TOP VIEW','start');
+ rect(X(0),Y(0),386*k,130*k,16,'#f5f8fa');
+ for(let y=9;y<125;y+=10)for(const [x,end] of [[8,137],[150,379]])for(let u=x;u<end-13;u+=43)rect(X(u),Y(y),Math.min(34,end-u)*k,5*k,4,'#dce5ea');
+ line(X(142),Y(0),X(142),Y(130));
+ rect(X(5),Y(23),132*k,21*k,6);
+ label(X(71),Y(37),'Dishcloth bar');
+ s+='<circle cx="'+X(182.5)+'" cy="'+Y(64)+'" r="'+35.5*k+'" fill="#e1e7ec" stroke="#506573"/>';
+ s+='<circle cx="'+X(182.5)+'" cy="'+Y(64)+'" r="'+32.5*k+'" fill="none" stroke="#506573"/>';
+ s+='<path d="M'+X(165)+' '+Y(91)+' L'+X(165)+' '+Y(102)+' L'+X(200)+' '+Y(102)+' L'+X(200)+' '+Y(91)+'" fill="#f5f8fa" stroke="#506573" stroke-width=".7"/>';
+ label(X(182.5),Y(66),'Ø65');
+ for(const [x,y,w,d,t] of [[222,19,51,81,'45 × 75'],[276,39,81,71,'75 × 65'],[354,39,26,31,'']]){
+  rect(X(x),Y(y),w*k,d*k,7);
+  rect(X(x+3),Y(y+3),(w-6)*k,(d-6)*k,5,'#f6f9fb');
+  if(t)label(X(x+w/2),Y(y+d/2),t);
+ }
+ label(706,151,'20 × 25','start');line(X(380),Y(53),700,146);
+ line(X(0),60,X(0),42);line(X(386),60,X(386),42);
+ dim(X(0),47,X(386),47,'386 proposed');
+ dim(803,Y(0),803,Y(130),'130');
+ dim(X(0),291,X(142),291,'142 left');dim(X(142),291,X(386),291,'244 right');
+ label(45,325,'FRONT VIEW','start');label(715,325,'RIGHT SIDE VIEW','start');
+ for(const start of [45,715])rect(start,H(22),start===45?386*k:130*1.25,18*.98,4);
+ for(const [x,w,h] of [[146,71,22],[222,51,65],[276,104,110]])rect(X(x),H(22+h),w*k,h*.98,4);
+ rect(X(5),H(182+7),132*k,14*.98,5);
+ for(const x of [5,126])rect(X(x),H(196),11*k,174*.98,7);
+ dim(X(16),H(148),X(126),H(148),'110 clear');
+ dim(X(78),H(182),X(78),H(22),'160 to center');
+ rect(715+39*1.25,H(132),71*1.25,110*.98,5);
+ rect(715+23*1.25,H(196),21*1.25,174*.98,7);
+ dim(862,H(132),862,H(22),'110');
+ label(45,513,'All dimensions in mm. Openings shown as clear internal sizes.','start');
+ drawing.innerHTML=s;
+}
+for(const [id,value] of [['assembled',false],['exploded',true]])document.querySelector('#'+id).onclick=()=>{
+ document.querySelector('#assembled').setAttribute('aria-pressed',String(!value));
+ document.querySelector('#exploded').setAttribute('aria-pressed',String(value));
+ renderView(value);
+};
+renderView(false); dimensioned();
+</script>
