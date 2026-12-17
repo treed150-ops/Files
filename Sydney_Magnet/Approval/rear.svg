@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="150mm" viewBox="-70 -68 140 150">
+<defs>
+<linearGradient id="face" x2=".7" y2="1"><stop stop-color="#44464a"/><stop offset="1" stop-color="#141519"/></linearGradient>
+<linearGradient id="lip" x2=".45" y2="1"><stop stop-color="#050608"/><stop offset="1" stop-color="#737579"/></linearGradient>
+<radialGradient id="floor" cx=".6" cy=".62" r=".64"><stop stop-color="#343539"/><stop offset=".72" stop-color="#26272b"/><stop offset="1" stop-color="#040506"/></radialGradient>
+<g id="p"><circle r="7.65" fill="url(#floor)" stroke="url(#lip)" stroke-width=".24"/></g></defs>
+<rect x="-70" y="-68" width="140" height="150" fill="#efeff1"/>
+<circle cy=".6" r="60.1" fill="#ccc"/>
+<circle r="60" fill="url(#lip)"/><circle r="59.7" fill="url(#face)"/>
+<use href="#p" y="-41"/><use href="#p" x="41"/><use href="#p" y="41"/><use href="#p" x="-41"/>
+<g text-anchor="middle" font-family="DejaVu Sans" fill="#20232a"><text y="69" font-size="4" font-weight="bold">REAR   /   Ø120 mm   •   3.2 mm backing</text><text y="76" font-size="3.4">4 × Ø15.3 mm   •   2.1 mm deep   •   41 mm from center</text></g></svg>
