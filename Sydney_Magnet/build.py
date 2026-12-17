@@ -193,7 +193,7 @@ blue=shape(((get('ring')-get('edge')-B-crest)+(B-get('panel'))+get('athletic fla
 gold=shape((get('swoosh')^foundation)-white-blue)
 # Raised foreground, nested blue stripes on white
 speed=shape(get('speed')^white)
-blue=shape(blue-white)
+blue=trim(shape(blue-white)-white.offset(.003))
 face={0:solid(disk(60),0,.5)+solid(disk(60)-disk(58.5),.5,.8)+solid(foundation,.8,1.2),
 3:solid(disk(58.5)-socket,.5,.8)+solid(leather-thread,.8,1.2)+solid(gold,1.2,1.7),
 4:solid(red+thread,.8,1.2),
@@ -210,7 +210,7 @@ for label,k,P,slots in [('03_Sydney_02','Sydney',S,[0,5,6,7]),('04_Dad_02','Dad'
   hair=shape(part('hair')-skin-mitt)
   white=shape((part('trim')+part('number'))-hair-skin-mitt)-hair-skin-mitt
   shirt=shape(part('shirt')-white-hair-skin-mitt)-white-hair-skin-mitt
-  black+=solid(white+shirt,.9,1.3)
+  black+=solid((white+shirt).offset(.025).offset(-.025)-skin-mitt-hair,.9,1.3)
   data.update({6:solid(hair,.9,1.3),2:solid(shirt,1.3,1.7),1:solid(white,1.3,1.9)})
  else:data[8]=solid(shape(part('shorts')-skin-mitt)-skin-mitt,.9,1.4)
  export(label,{0:black,**data},slots,3.7)
