@@ -7,6 +7,8 @@ M=md.Manifold
 W,H,R=228.,80.,5.
 wall,floor,rib=2.4,2.4,1.8
 eng,fit,lead=3.,.20,.60
+lidfit=.20  # V2 reference only, awaiting V3 tests
+lid_trials=(.05,.10,.15)
 blade,mount,cross,end=1.8,.20,.20,.30
 card,tagfit=1.2,.35
 inside=W-2*wall
@@ -52,7 +54,7 @@ def box():
      block(rib,rib+.2,H-eng-6,x,-W/2-rib/2+.1,6)])
   bits.append(union(side).rotate((0,0,90*j)))
  return union(bits)
-def lid(w=W,c=fit):
+def lid(w=W,c=lidfit):
  # supported peripheral ring and two pinch handles inside the bearing line
  m=shell(w,12,c)
  if w>100:
@@ -101,30 +103,50 @@ for x in stations:
  div.rotate((-90,0,90)).translate((x+blade/2,0,floor+D/2))])
 assert (body ^ union(grid)).volume()<1e-5
 assert abs(union(grid).volume()-len(grid)*div.volume())<.001
-add('Medium',body)
-add('Lid',cover)
-add('Divider',div)
-add('Label',block(60,20,card))
 # Check both lid interfaces and the production label at its stop.
 assert (cover ^ body.translate((0,0,12-eng))).volume()<1e-5
 assert (body ^ block(60,card,20,0,-W/2-card/2-tagfit,H/2-10)).volume()<1e-5
-tests=[]
-t=f'L{fit:.2f}'
-socket=mark(shell(36,12,fit),t,floor)
-plug=mark(lid(36,fit),t,floor)
-assert (socket ^ plug.translate((0,0,12-eng))).volume()<1e-5
-for k,m,x in [('socket',socket,103),('plug',plug,153)]:
- n=t+'_'+k
- add(n,m)
- tests.append((n,x,170))
-for x,c in zip([50,128,206],[.30,.35,.40]):
- t=f'T{c:.2f}'
- track=block(68,wall,28,0,wall/2)+holder(0,6,c)+mark(block(68,15,1.8,0,9),t,1.8,0,9)
- gauge=mark(block(60,20,card),t,card,0,0,True)
- assert (track ^ gauge.rotate((90,0,0)).translate((0,-c,16))).volume()<1e-5
- add(t+'_track',track)
- add(t+'_label',gauge)
- tests.extend([(t+'_track',x,123),(t+'_label',x,90)])
-plates=[('V2 lid and label',tests),('Medium',[('Medium',128,128)]),('Universal lid',[('Lid',128,128)]),('Dividers A',[('Divider',128,y) for y in [52,128,204]]),('Dividers B',[('Divider',128,y) for y in [52,128,204]]),('Label',[('Label',128,128)])]
-from export import projects
-projects(parts,plates)
+
+def build_medium():
+ # Explicit rebuild only. The archived V2 test uses its original value.
+ add('Medium',body)
+ add('Lid',cover)
+ add('Divider',div)
+ add('Label',block(60,20,card))
+ tests=[]
+ t='L0.20'
+ socket=mark(shell(36,12,fit),t,floor)
+ plug=mark(lid(36,.20),t,floor)
+ assert (socket ^ plug.translate((0,0,12-eng))).volume()<1e-5
+ for k,m,x in [('socket',socket,103),('plug',plug,153)]:
+  n=t+'_'+k
+  add(n,m)
+  tests.append((n,x,170))
+ for x,c in zip([50,128,206],[.30,.35,.40]):
+  t=f'T{c:.2f}'
+  track=block(68,wall,28,0,wall/2)+holder(0,6,c)+mark(block(68,15,1.8,0,9),t,1.8,0,9)
+  gauge=mark(block(60,20,card),t,card,0,0,True)
+  assert (track ^ gauge.rotate((90,0,0)).translate((0,-c,16))).volume()<1e-5
+  add(t+'_track',track)
+  add(t+'_label',gauge)
+  tests.extend([(t+'_track',x,123),(t+'_label',x,90)])
+ plates=[('V2 lid and label',tests),('Medium',[('Medium',128,128)]),('Universal lid',[('Lid',128,128)]),('Dividers A',[('Divider',128,y) for y in [52,128,204]]),('Dividers B',[('Divider',128,y) for y in [52,128,204]]),('Label',[('Label',128,128)])]
+ from export import projects
+ projects(parts,plates)
+
+def build_v3():
+ from export import projects
+ tests=[]
+ for x,c in zip((74,128,182),lid_trials,strict=True):
+  code=f'L{c:.2f}'
+  socket=mark(mark(shell(36,12,fit),code,floor,0,4),'BODY',floor,0,-4)
+  plug=mark(mark(lid(36,c),code,floor,0,4),'LID',floor,0,-4)
+  assert (socket ^ plug.translate((0,0,12-eng))).volume()<1e-5
+  for role,m,y in [('BODY',socket,103),('LID',plug,153)]:
+   name=code+'_'+role
+   add(name,m)
+   tests.append((name,x,y))
+ projects(parts,[('V3 lid fit',tests)],'Coupons_V3')
+
+if __name__=='__main__':
+ build_v3()
