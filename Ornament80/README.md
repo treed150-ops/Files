@@ -1,30 +1,16 @@
-# Ornament storage • Medium 80 • V3 lid trials
+# Ornament80 V4 • Medium production release
 
-**Print [Coupons_V3.3mf](Coupons_V3.3mf) only.** One plate holds three pairs, six pieces in total. The production files and illustration below remain at V2. The lid is pending physical approval.
+Open [Ornament80_V4.3mf](Ornament80_V4.3mf) as a project. Print one medium set for full-size physical approval. All dimensions are in mm. No test pieces are included.
 
-## Test procedure
+| Plate | Part | Quantity | Estimated PLA |
+|---|---|---:|---:|
+| 1 | [Medium body](stl/Medium.stl) | 1 | 369.5 g |
+| 2 | [Universal lid](stl/Lid.stl) | 1 | 187.6 g |
+| 3 | [Dividers](stl/Divider.stl) | 3 | 101.2 g |
+| 4 | [Dividers](stl/Divider.stl) | 3 | 101.2 g |
+| 5 | [Blank label](stl/Label.stl) | 1 | 1.8 g |
 
-Use the same P2S, PLA, 0.6 mm nozzle, 0.60 mm width and 0.30 mm layer settings as before. Keep XY compensation and filament calibration consistent. Allow the pieces to cool completely.
-
-1. Start with L0.15, then try L0.10 and L0.05. Match the codes. Keep both openings up and lower **LID onto BODY**. Reversing them tests the fixed 0.20 stacking fit.
-2. Check that the pair seats flat at 21 mm combined height. Rotate the lid a quarter turn and repeat. Stop if it binds. Avoid forcing or prying.
-3. Record play and removal effort for each pair. Prefer the loosest fit that limits play and lifts off comfortably by hand through several cycles. If none qualify, leave the lid pending.
-
-| Code | BODY opening | LID plug | Gap per side | PLA per pair | Result |
-|---|---:|---:|---:|---:|---|
-| L0.05 | 36.00 | 35.90 | 0.05 | 14.89 g | Pending |
-| L0.10 | 36.00 | 35.80 | 0.10 | 14.86 g | Pending |
-| L0.15 | 36.00 | 35.70 | 0.15 | 14.83 g | Pending |
-
-**Plate estimate is 44.6 g PLA** from solid volumes at 1.24 g/cm³ before purge and waste. All six 39.6 × 39.6 × 12 mm meshes passed volume and watertightness checks. The assembled pairs have no modeled interference. The reloaded project fits the 256 mm cube. Slicing and physical removal tests remain pending.
-
-## Geometry audit
-
-All dimensions are in mm. V2 physical results were L0.20 too loose, T0.30 too loose, T0.35 perfect and T0.40 too loose. The approved stacking, guide and crossing gaps remain 0.20 each. The label gap remains 0.35.
-
-V2 used two identical shells. The production 228.00 opening and 227.60 plug and the coupon 36.00 opening and 35.60 plug both measure 0.20 per side. V3 uses the production shell and lid functions with the same R5 reference corners, 3 engagement, perimeter seat and 0.6 chamfers. Only the lid bottom varies between trials. The marking on BODY identifies its matching LID. The socket opening stays fixed.
-
-The table reports measured STL spans across opposite flats on both axes midway through engagement. Divide the opening minus plug width by two. The gaps widen at the lead-ins. The short coupons reproduce the local mating surfaces but cannot predict full-perimeter friction, shrinkage or warping. Confirm hand removal again at full size after coupon approval. Shallow and deep variants remain on hold.
+**All five plates total approximately 761.2 g** for 16 cells. A 4-cell set uses about 626.3 g and a 9-cell set about 693.8 g. Each strip uses 33.72 g. Estimates use unrounded solid volumes at 1.24 g/cm³ and exclude purge, brim and waste. Use Bambu Studio for sliced consumption and time.
 
 ![Dimensioned assembly](Assembly.png)
 
@@ -32,22 +18,11 @@ The table reports measured STL spans across opposite flats on both axes midway t
 
 Open the 3MF as a project in Bambu Studio. Verify the installed P2S 0.6 nozzle preset, select the actual build plate and calibrated filament, and use the same spool and settings for tests and production. The suggested material is matte PLA for indoor storage. Avoid hot attics with PLA. Repeat the tests if switching materials.
 
-Use 0.60 line width, 0.30 first and subsequent layers, three requested wall loops, four top and bottom layers, supports off and no raft. Keep XY scaling at 100%. Check the sliced preview for continuous wall paths, readable markings, open slots and a continuous first layer. The nominal 80 height is between whole 0.30 layers. Check the sliced top height and use a shorter final layer if needed to stay at or below 80. Clean the bed thoroughly and keep drafts off the broad base. If corners lift, try a 4 mm outer brim on large parts and deburr it before fitting.
+Use 0.60 line width, 0.30 first and subsequent layers, three requested wall loops, four top and bottom layers, supports off and no raft. Keep XY scaling at 100%. Check the sliced preview for continuous wall paths, open slots and a continuous first layer. The nominal 80 height is between whole 0.30 layers. Check the sliced top height and use a shorter final layer if needed to stay at or below 80. Clean the bed thoroughly and keep drafts off the broad base. If corners lift, try a 4 mm outer brim on large parts and deburr it before fitting.
 
-## Physical tests and V2 decisions
+## Assembly
 
-Round one used PLA on a Bambu P2S with a 0.6 nozzle, 0.60 extrusion width and 0.30 layers. All fit values are per side.
-
-| Round one | Physical result | V2 production setting |
-|---|---|---|
-| S0.20 / S0.30 / S0.40 | Perfect / too loose / too loose | 0.20 stacking |
-| L0.30 | Too loose | 0.20 lid |
-| M0.20 and X0.20 | Both perfect | 0.20 guides and crossings |
-| T0.25 | Too tight | 0.35 label, pending confirmation |
-
-## V2 production reference • pending lid approval
-
-Ornament80.3mf has six plates. Plate 1 contains the old V2 tests. Skip it. Plates 2 and 3 each carry one part, body then lid. Plates 4 and 5 carry three interchangeable dividers each. Skip or delete surplus copies for smaller grids. Plate 6 holds a blank label. The STLs are in print orientation. Print the rim and lid grips facing up, dividers and label flat.
+Print the body and lid open side up. Print the label and strips flat. Leave out unused strips for smaller layouts.
 
 1. Count the five guide pairs along each wall from left to right or front to back. Use matching positions on opposite walls. The guide centers are 55.8, 74.4, 111.6, 148.8 and 167.4 from the inside edge.
 2. Lower the first set of strips into the 9 high guides with slots facing up. Fit the perpendicular set slots down. Ease both ends into their guides as the intersections engage. All bottom edges should sit on the floor.
@@ -62,26 +37,35 @@ Ornament80.3mf has six plates. Plate 1 contains the old V2 tests. Skip it. Plate
 3. Slide the blank label into the exterior track from above. Leave the top 2 exposed for removal. Keep ornaments, hooks and padding below the divider tops, 69.6 above the floor. Allow extra room for fragile decorations.
 4. Lower another box or the lid straight into the collar. The flat perimeter seat carries the load. Each added box contributes 77 in height. Pinch the two textured bars to lift the lid. Support the box from below when carrying it.
 
-## V2 verification and material
+## Approved clearances and audit
 
-The body including the label holder spans 231.6 × 232.9 × 80. The extra 0.10 clearance on each face of the label adds 0.20 to overall depth while preserving the 1.2 lip. The lid spans 231.6 × 231.6 × 12. The nominal P2S volume is 256 cubed. The generator checks plate bounds and spacing, reloads each STL to check for a single watertight volume, and tests solid intersections at the stack and grid positions. The projects were checked by ZIP/XML parsing and independent mesh import. V2 slicing and physical tests are pending.
+| Parameter | Per side | Application |
+|---|---:|---|
+| fit | 0.20 | Body on body or body on lid |
+| lidfit | 0.10 | Lid bottom in body rim |
+| mount | 0.20 | Divider guides |
+| cross | 0.20 | Divider intersections |
+| tagfit | 0.35 | Label width and thickness |
 
-Estimated PLA mass from solid mesh volumes at 1.24 g/cm³, excluding purge and waste
+V3 physical results were L0.05 too tight, L0.10 perfect and L0.15 too tight. The archived project meshes matched their individual STLs triangle for triangle. Inspection of the embossed BODY and LID marks confirmed the correct pairs. Socket widths were 36.00 across both axes and plugs measured 35.90, 35.80 and 35.70 respectively. No geometry or marking error was found to explain the unexpected L0.15 result. The physical cause remains undetermined.
 
-| Part or set | Grams |
-|---|---:|
-| Medium body | 369.5 |
-| Lid | 187.3 |
-| One divider | 33.7 |
-| Blank label | 1.8 |
-| V2 coupon plate | 46.5 |
-| 4 / 9 / 16 cells with lid and label | 626.0 / 693.4 / 760.9 |
-| All six plates including tests | 807.3 |
+The V4 lid plug measures 227.80 across flats in the 228.00 socket. The body plug stays 227.60. Both use 3 engagement and 0.6 lead-ins. The body including its label holder measures 231.6 × 232.9 × 80. The lid measures 231.6 × 231.6 × 12. Closed height is 89.
 
-Totals use unrounded volumes. Use Studio's sliced estimates for actual filament and print time.
+## Validation and first assembly
 
-## Edit and rebuild
+Each STL passed single-volume and watertightness checks. The generator checked interference for both stack configurations, the lid, the label and all divider positions. The reloaded 3MF matched the STLs and passed plate membership, spacing and 256 × 256 × 256 build-volume checks. Bambu Studio slicing and full-size printing are pending.
 
-Use Python 3.12 in this folder. Install with `python -m pip install -r requirements.txt`. Run `python design.py` to regenerate only the six V3 STLs and V3 project. Run `python verify_v3.py` with the V2 reference STLs present to check the exported geometry. The preview script renders the reference assembly.
+Check the cooled body for corner lift. Confirm that the lid seats evenly and lifts off by hand without forcing, that the grid seats fully and that the label slides freely. Check an empty stack for rocking before loading ornaments. No load rating has been established. The 30 and 120 variants remain on hold pending physical approval of the assembled medium box.
 
-In design.py, `fit` controls body stacking. The independent `lidfit` retains the V2 reference value of 0.20 until results arrive. The trial loop passes each candidate directly to the lid function. The upper socket is independent of both plug clearances. Keep `mount`, `cross` and `tagfit` at their approved values. The separate build_medium() function is reserved for a later production rebuild.
+## Rebuild
+
+Use Python 3.12 from this folder. Run the following commands in order.
+
+```sh
+python -m pip install -r requirements.txt
+python design.py
+python verify_v4.py
+python preview.py
+```
+
+The editable dimensions are at the top of design.py. The illustration and validation targets describe this release. The repository stores V1 through V3 snapshots separately under archive. The production ZIP contains V4 only.

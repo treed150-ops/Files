@@ -1,14 +1,11 @@
 """Ornament 80 • millimetres. Run from this directory."""
 import numpy as np, trimesh as tr, manifold3d as md
 from pathlib import Path
-from matplotlib.textpath import TextPath
-from matplotlib.font_manager import FontProperties
 M=md.Manifold
 W,H,R=228.,80.,5.
 wall,floor,rib=2.4,2.4,1.8
 eng,fit,lead=3.,.20,.60
-lidfit=.20  # V2 reference only, awaiting V3 tests
-lid_trials=(.05,.10,.15)
+lidfit=.10  # Independent lid underside clearance per side
 blade,mount,cross,end=1.8,.20,.20,.30
 card,tagfit=1.2,.35
 inside=W-2*wall
@@ -70,12 +67,6 @@ def strip(l,h,xs):
  m=block(l,h,blade)
  for x in xs:m-=block(blade+2*cross,h/2+1.3,blade+2,x,h/4+.35,-1)
  return m
-def mark(m,t,z,x=0,y=0,cut=False):
- p=TextPath((0,0),t,size=5.4,prop=FontProperties(family='DejaVu Sans',weight='bold'))
- a=md.CrossSection(p.to_polygons(),md.FillRule.EvenOdd)
- u,v,b,d=a.bounds()
- stamp=a.extrude(.7).translate((x-(u+b)/2,y-(v+d)/2,z-(.6 if cut else .1)))
- return m-stamp if cut else m+stamp
 parts={}
 def add(name,m):
  assert len(m.decompose())==1,name
@@ -108,45 +99,13 @@ assert (cover ^ body.translate((0,0,12-eng))).volume()<1e-5
 assert (body ^ block(60,card,20,0,-W/2-card/2-tagfit,H/2-10)).volume()<1e-5
 
 def build_medium():
- # Explicit rebuild only. The archived V2 test uses its original value.
  add('Medium',body)
  add('Lid',cover)
  add('Divider',div)
  add('Label',block(60,20,card))
- tests=[]
- t='L0.20'
- socket=mark(shell(36,12,fit),t,floor)
- plug=mark(lid(36,.20),t,floor)
- assert (socket ^ plug.translate((0,0,12-eng))).volume()<1e-5
- for k,m,x in [('socket',socket,103),('plug',plug,153)]:
-  n=t+'_'+k
-  add(n,m)
-  tests.append((n,x,170))
- for x,c in zip([50,128,206],[.30,.35,.40]):
-  t=f'T{c:.2f}'
-  track=block(68,wall,28,0,wall/2)+holder(0,6,c)+mark(block(68,15,1.8,0,9),t,1.8,0,9)
-  gauge=mark(block(60,20,card),t,card,0,0,True)
-  assert (track ^ gauge.rotate((90,0,0)).translate((0,-c,16))).volume()<1e-5
-  add(t+'_track',track)
-  add(t+'_label',gauge)
-  tests.extend([(t+'_track',x,123),(t+'_label',x,90)])
- plates=[('V2 lid and label',tests),('Medium',[('Medium',128,128)]),('Universal lid',[('Lid',128,128)]),('Dividers A',[('Divider',128,y) for y in [52,128,204]]),('Dividers B',[('Divider',128,y) for y in [52,128,204]]),('Label',[('Label',128,128)])]
+ plates=[('Medium',[('Medium',128,128)]),('Universal lid',[('Lid',128,128)]),('Dividers A',[('Divider',128,y) for y in [52,128,204]]),('Dividers B',[('Divider',128,y) for y in [52,128,204]]),('Label',[('Label',128,128)])]
  from export import projects
- projects(parts,plates)
-
-def build_v3():
- from export import projects
- tests=[]
- for x,c in zip((74,128,182),lid_trials,strict=True):
-  code=f'L{c:.2f}'
-  socket=mark(mark(shell(36,12,fit),code,floor,0,4),'BODY',floor,0,-4)
-  plug=mark(mark(lid(36,c),code,floor,0,4),'LID',floor,0,-4)
-  assert (socket ^ plug.translate((0,0,12-eng))).volume()<1e-5
-  for role,m,y in [('BODY',socket,103),('LID',plug,153)]:
-   name=code+'_'+role
-   add(name,m)
-   tests.append((name,x,y))
- projects(parts,[('V3 lid fit',tests)],'Coupons_V3')
+ projects(parts,plates,'Ornament80_V4')
 
 if __name__=='__main__':
- build_v3()
+ build_medium()
