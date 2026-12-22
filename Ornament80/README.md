@@ -1,6 +1,6 @@
-# Ornament storage • Medium 80
+# Ornament storage • Medium 80 • V2
 
-**Print Coupons.3mf first.** Approve the fit checks below before printing any full-size part. Only the 80 mm body is included. The lid adds 9 mm when seated. All dimensions are in mm.
+**Print [Coupons_V2.3mf](Coupons_V2.3mf) first.** Approve the fit checks below before printing any full-size part. Only the 80 mm body is included. The lid adds 9 mm when seated. All dimensions are in mm.
 
 ![Dimensioned assembly](Assembly.png)
 
@@ -10,17 +10,29 @@ Open the 3MF as a project in Bambu Studio. Verify the installed P2S 0.6 nozzle p
 
 Use 0.60 line width, 0.30 first and subsequent layers, three requested wall loops, four top and bottom layers, supports off and no raft. Keep XY scaling at 100%. Check the sliced preview for continuous wall paths, readable markings, open slots and a continuous first layer. The nominal 80 height is between whole 0.30 layers. Check the sliced top height and use a shorter final layer if needed to stay at or below 80. Clean the bed thoroughly and keep drafts off the broad base. If corners lift, try a 4 mm outer brim on large parts and deburr it before fitting.
 
-## Fit record
+## Physical tests and V2 decisions
 
-Allow everything to cool. Remove loose strings and brim residue. Numbers on the pieces give clearance per side in mm. Mark each result before proceeding.
+Round one used PLA on a Bambu P2S with a 0.6 nozzle, 0.60 extrusion width and 0.30 layers. All fit values are per side.
 
-- [ ] **S0.20 / S0.30 / S0.40** — Set each shorter plug into its matching taller socket, open sides up. The sockets have the same opening. Start with 0.30. Try each in both orientations a quarter turn apart. Look for a level seat 3 deep, easy hand removal and little side play. The pair should measure 19 high. Record preferred clearance ____.
-- [ ] **M0.20** — Stand the rectangular tongue on its short edge and insert one vertical end between the two guides. Its bottom should touch the floor without spreading the guides. Slot width is 2.2.
-- [ ] **X0.20** — Stand the two slotted pieces at right angles with one slot up and one down. Press to flush top and bottom edges. Reject bowing or a forced fit.
-- [ ] **L0.30** — Nest the two equal-height pieces. Check for a level 21 overall height, smooth lift and no binding. These sample the lid perimeter only.
-- [ ] **T0.25** — Slide the marked card down into the track until it stops. Check that it stays behind both lips and lift it out by the exposed edge.
+| Round one | Physical result | V2 production setting |
+|---|---|---|
+| S0.20 / S0.30 / S0.40 | Perfect / too loose / too loose | 0.20 stacking |
+| L0.30 | Too loose | 0.20 lid |
+| M0.20 and X0.20 | Both perfect | 0.20 guides and crossings |
+| T0.25 | Too tight | 0.35 label, pending confirmation |
 
-If a fit fails, adjust the corresponding parameter in design.py and regenerate. Keep the same stacking clearance for the lid and body. Retest before scaling up. Small rings cannot predict full-bed warping. Check the first empty full-size assembly for rocking, corner lift and lid clearance before making multiples. No physical tests or load rating have been established.
+## Round two • eight pieces
+
+Run the standalone V2 project **or** plate 1 of Ornament80.3mf once. The first-round files are archived under archive/V1. Let parts cool, remove loose strings and match the marks.
+
+- [ ] **L0.20** — Nest the two identical open rings facing up. Rotate a quarter turn and repeat. Look for 3 engagement, 21 combined height, a level seat, minimal play and easy hand removal.
+- [ ] **T0.30** — Slide the matching label down to the stop. Record fit ____.
+- [ ] **T0.35** — Check the production setting. Record fit ____.
+- [ ] **T0.40** — Compare removal effort and side play. Record fit ____.
+
+Choose the closest fit that slides freely, holds behind both lips and lifts out by the exposed edge. If the preferred fit differs from 0.35, change tagfit and regenerate before printing the body. If the lid binds or rocks, review the lid fit separately before changing the proven stack setting.
+
+After coupon approval, test the empty full-size medium box with its lid, label and dividers. Check for corner lift, rocking and full rim seating. Test stacked boxes before loading ornaments. No load rating has been established. Both coupon and full-size approval are pending. Other heights remain on hold.
 
 ## Production and assembly
 
@@ -41,9 +53,21 @@ Ornament80.3mf has six plates. Plate 1 repeats the tests. Plates 2 and 3 each ca
 
 ## Verification and material
 
-The body including the label holder spans 231.6 × 232.7 × 80. The lid spans 231.6 × 231.6 × 12. The nominal P2S volume is 256 cubed. The generator checks plate bounds and spacing, reloads each STL to check for a single watertight volume, and tests solid intersections at the stack and grid positions. The projects were checked by ZIP/XML parsing and independent mesh import. Bambu Studio slicing and printer tests are pending.
+The body including the label holder spans 231.6 × 232.9 × 80. The extra 0.10 clearance on each face of the label adds 0.20 to overall depth while preserving the 1.2 lip. The lid spans 231.6 × 231.6 × 12. The nominal P2S volume is 256 cubed. The generator checks plate bounds and spacing, reloads each STL to check for a single watertight volume, and tests solid intersections at the stack and grid positions. The projects were checked by ZIP/XML parsing and independent mesh import. V2 slicing and physical tests are pending.
 
-Solid-volume estimates at 1.24 g/cm³ are 369 g for the body, 187 g for the lid, 33.7 g per divider, 1.8 g for the label and 76 g for the separate test plate. A 16-cell set is about 760 g before tests, purge and waste. Use Studio's sliced estimates for print time and actual filament.
+Estimated PLA mass from solid mesh volumes at 1.24 g/cm³, excluding purge and waste
+
+| Part or set | Grams |
+|---|---:|
+| Medium body | 369.5 |
+| Lid | 187.3 |
+| One divider | 33.7 |
+| Blank label | 1.8 |
+| V2 coupon plate | 46.5 |
+| 4 / 9 / 16 cells with lid and label | 626.0 / 693.4 / 760.9 |
+| All six plates including tests | 807.3 |
+
+Totals use unrounded volumes. Use Studio's sliced estimates for actual filament and print time.
 
 ## Edit and rebuild
 

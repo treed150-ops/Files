@@ -8,7 +8,7 @@ def meta(node,**kw):
  for k,v in kw.items():sub(node,'metadata',key=k,value=str(v))
 def xml(node):return E.tostring(node,encoding='utf-8',xml_declaration=True)
 def projects(parts,plates):
- for filename,plan in [('Ornament80',plates),('Coupons',plates[:1])]:
+ for filename,plan in [('Ornament80',plates),('Coupons_V2',plates[:1])]:
   root=E.Element('model',unit='millimeter',xmlns='http://schemas.microsoft.com/3dmanufacturing/core/2015/02',**{'xmlns:BambuStudio':'http://schemas.bambulab.com/package/2021'})
   for k,v in [('Application','BambuStudio-02.09.01.70'),('BambuStudio:3mfVersion','1'),('Title',filename)]:
    sub(root,'metadata',name=k).text=v
