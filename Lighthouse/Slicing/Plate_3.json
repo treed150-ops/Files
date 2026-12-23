@@ -1,0 +1,188 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 1534.40234375,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 151.53158569335938,
+                "Bridge": 19.889387130737305,
+                "Custom": 403.89202880859375,
+                "Flush": 6522.20361328125,
+                "Gap infill": 4.376392841339111,
+                "Inner wall": 1893.2418212890625,
+                "Internal solid infill": 499.577880859375,
+                "Outer wall": 4055.07666015625,
+                "Prime tower": 1265.3507080078125,
+                "Sparse infill": 147.92880249023438,
+                "Top surface": 34.592071533203125,
+                "Travel": 2203.98828125,
+                "Undefined": 2196.242431640625
+            },
+            "filament_change_times": 67,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 5.475443363189697,
+                    "total_used_g": 16.97378158569336
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 3.0856080055236816,
+                    "total_used_g": 12.422511100769043
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 3,
+                    "main_used_g": 4.882045269012451,
+                    "total_used_g": 10.240697860717773
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 4,
+                    "main_used_g": 0.05879729613661766,
+                    "total_used_g": 7.540397644042969
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 8984.5234375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 130.5,
+                        "height": 4.360000133514404,
+                        "width": 127.0,
+                        "x": 64.5,
+                        "y": 59.75,
+                        "z": -6.67572024326546e-08
+                    },
+                    "id": 5,
+                    "name": "Garland",
+                    "triangle_count": 736572
+                },
+                {
+                    "bbox": {
+                        "depth": 7.40000057220459,
+                        "height": 3.109999895095825,
+                        "width": 17.400001525878906,
+                        "x": 59.29999923706055,
+                        "y": 34.29999923706055,
+                        "z": 1.1205673189351728e-07
+                    },
+                    "id": 9,
+                    "name": "Swag0",
+                    "triangle_count": 22676
+                },
+                {
+                    "bbox": {
+                        "depth": 10.30000114440918,
+                        "height": 3.100555896759033,
+                        "width": 20.19999885559082,
+                        "x": 87.9000015258789,
+                        "y": 32.849998474121094,
+                        "z": -7.984160887986036e-09
+                    },
+                    "id": 13,
+                    "name": "Swag1",
+                    "triangle_count": 27776
+                },
+                {
+                    "bbox": {
+                        "depth": 11.40000057220459,
+                        "height": 3.109999895095825,
+                        "width": 22.5,
+                        "x": 120.75,
+                        "y": 32.29999923706055,
+                        "z": 1.1205673189351728e-07
+                    },
+                    "id": 17,
+                    "name": "Swag2",
+                    "triangle_count": 29964
+                },
+                {
+                    "bbox": {
+                        "depth": 8.19999885559082,
+                        "height": 3.096400022506714,
+                        "width": 13.100003242492676,
+                        "x": 156.4499969482422,
+                        "y": 33.900001525878906,
+                        "z": -1.125335735707722e-08
+                    },
+                    "id": 21,
+                    "name": "Swag3",
+                    "triangle_count": 16268
+                },
+                {
+                    "bbox": {
+                        "depth": 9.19999885559082,
+                        "height": 2.390000104904175,
+                        "width": 9.200006484985352,
+                        "x": 181.39999389648438,
+                        "y": 33.400001525878906,
+                        "z": -5.2452087118126656e-08
+                    },
+                    "id": 25,
+                    "name": "Door_wreath",
+                    "triangle_count": 19352
+                }
+            ],
+            "times": {
+                "conflict_check_time": 6478,
+                "detect_overhangs_time": 1305,
+                "export_gcode_time": 60339,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 11660,
+                "infill_generate_time": 17481,
+                "infill_time": 71117,
+                "ironing_time": 0,
+                "make_perimeters_time": 494683,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 433,
+                "prepare_infill_time": 53583,
+                "region_split_time": 2466,
+                "skirt_brim_time": 2,
+                "slice_layers_time": 34381,
+                "sliced_time": 648644,
+                "sliced_time_with_cache": 60341,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 2110,
+                "wall_time": 457834,
+                "wipe_tower_time": 492
+            },
+            "total_predication": 17194.224609375,
+            "triangle_count": 852608,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 0,
+        "export_slicedata_time": 0,
+        "export_time": 1,
+        "import_time": 37355,
+        "load_slicedata_time": 0,
+        "prepare_time": 39903
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

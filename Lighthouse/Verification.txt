@@ -1,0 +1,22 @@
+Christmas_Lighthouse_Ornament.3mf 9
+   Landscape ['#FAFAF8', '#9BC9F0', '#13652B', '#777883']
+   Architecture ['#FAFAF8', '#754023', '#222028', '#FFC22A']
+   Christmas_Decorations ['#FAFAF8', '#13652B', '#DD0E1D', '#754023']
+Plate_1_Landscape.3mf 1
+   Landscape ['#FAFAF8', '#9BC9F0', '#777883', '#13652B']
+Plate_2_Architecture.3mf 2
+   Architecture ['#754023', '#222028', '#FFC22A', '#FAFAF8']
+Plate_3_Christmas_Decorations.3mf 6
+   Christmas_Decorations ['#13652B', '#DD0E1D', '#754023', '#FAFAF8']
+Alignment_Fit_Coupon.stl 2 solids [43.9988 12.      2.    ]
+Components/Beacon.stl 1 solids [38.3    20.9     2.3636]
+Components/Cottage.stl 1 solids [51.4  33.    2.92]
+Components/Door_wreath.stl 1 solids [9.2  9.2  2.39]
+Components/Garland.stl 1 solids [127.   130.5    4.36]
+Components/Landscape.stl 1 solids [130.1    139.3      4.2596]
+Components/Swag0.stl 1 solids [17.4   7.4   3.11]
+Components/Swag1.stl 1 solids [20.2    10.3     3.1006]
+Components/Swag2.stl 1 solids [22.5  11.4   3.11]
+Components/Swag3.stl 1 solids [13.1     8.2     3.0964]
+Lighthouse_Ornament_Assembled.stl 1 solids [130.1 139.3   6. ]
+Passed 47 STLs
