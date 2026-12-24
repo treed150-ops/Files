@@ -7,7 +7,7 @@ sub=E.SubElement
 def meta(node,**kw):
  for k,v in kw.items():sub(node,'metadata',key=k,value=str(v))
 def xml(node):return E.tostring(node,encoding='utf-8',xml_declaration=True)
-def projects(parts,plates,filename):
+def projects(parts,plates,filename,profile="P2S.json"):
  plan=plates
  root=E.Element('model',unit='millimeter',xmlns='http://schemas.microsoft.com/3dmanufacturing/core/2015/02',**{'xmlns:BambuStudio':'http://schemas.bambulab.com/package/2021'})
  for k,v in [('Application','BambuStudio-02.09.01.70'),('BambuStudio:3mfVersion','1'),('Title',filename)]:
@@ -52,7 +52,7 @@ def projects(parts,plates,filename):
   out.writestr('_rels/.rels','<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>')
   out.writestr('3D/3dmodel.model',xml(root))
   out.writestr('Metadata/model_settings.config',xml(cfg))
-  out.write('P2S.json','Metadata/project_settings.config')
+  out.write(profile,'Metadata/project_settings.config')
  with ZipFile(filename+'.3mf') as z:
   assert not z.testzip()
   assert len(E.fromstring(z.read('Metadata/model_settings.config')).findall('plate'))==len(plan)

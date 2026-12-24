@@ -51,9 +51,9 @@ def box():
      block(rib,rib+.2,H-eng-6,x,-W/2-rib/2+.1,6)])
   bits.append(union(side).rotate((0,0,90*j)))
  return union(bits)
-def lid(w=W,c=lidfit):
+def lid(w=W,c=lidfit,height=12):
  # supported peripheral ring and two pinch handles inside the bearing line
- m=shell(w,12,c)
+ m=shell(w,height,c)
  if w>100:
   for i in [-1,1]:
    m+=block(46,3,6,0,i*84,floor)
@@ -97,15 +97,3 @@ assert abs(union(grid).volume()-len(grid)*div.volume())<.001
 # Check both lid interfaces and the production label at its stop.
 assert (cover ^ body.translate((0,0,12-eng))).volume()<1e-5
 assert (body ^ block(60,card,20,0,-W/2-card/2-tagfit,H/2-10)).volume()<1e-5
-
-def build_medium():
- add('Medium',body)
- add('Lid',cover)
- add('Divider',div)
- add('Label',block(60,20,card))
- plates=[('Medium',[('Medium',128,128)]),('Universal lid',[('Lid',128,128)]),('Dividers A',[('Divider',128,y) for y in [52,128,204]]),('Dividers B',[('Divider',128,y) for y in [52,128,204]]),('Label',[('Label',128,128)])]
- from export import projects
- projects(parts,plates,'Ornament80_V4')
-
-if __name__=='__main__':
- build_medium()
