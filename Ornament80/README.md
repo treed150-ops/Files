@@ -1,97 +1,81 @@
-# Ornament80 V5 • Medium latch prototype
+# Ornament80 V6 • Screw-free mechanism trial
 
-**Approval stage. Print [Approval_V5.3mf](Approval_V5.3mf) only.** Review the pictures and test the small assembly before any full-size print or permanent modification. Keep the V4 body and dividers. The revised lid replaces the unprinted V4 lid. Shallow and deep designs remain on hold.
+**Stage 1 only.** Print the two small plates below. Use the same parts to test one joint at a time. You need no screws, glue, purchased hardware, or modifications to your printed V4 box for these tests. Keep the V4 box and dividers intact. The larger approval assembly, full-size production release and additional heights are on hold.
 
-![Review sheet](Review.png)
+![Assembly order and lever positions](Review.png)
 
-[Open](Open.png) · [Closed](Closed.png) · [Retrofit jig](Retrofit.png) · [Exploded](Exploded.png) · [Medium](Assembly.png) · [Through-lid stack](Stacked.png)
+[Exploded](Exploded.png) · [Open](Open.png) · [Closed](Closed.png) · [Validation results](Validation.txt)
 
-## What locks
+## Print both plates
 
-Each joint has two opposed, independent PETG rotary flip locks. The spring hook moves past a cam crest and relaxes into a pocket around the upper module's lower pin. A stop limits travel in the closing direction. The headed pins guide the hook and are retained by screws. No hinge crosses a seam. The seated perimeter carries stack weight. Keep both latches open while placing or lifting a module.
+| Project | Pieces | Estimated filament |
+|---|---:|---:|
+| [Pin_Test_PETG_V6.3mf](Pin_Test_PETG_V6.3mf) | 4 solid pins and 4 cross keys | 3.33 g PETG |
+| [Latch_Test_PLA_V6.3mf](Latch_Test_PLA_V6.3mf) | 3 edge samples and 2 levers | 14.12 g PLA |
 
-Use the label face as the front. Standard body-to-body joints use the left and right faces. Align the labels or turn the next body 180°. Seat the lid with its **lower** catches facing the two levers. Its upper pivot pads are on the other two faces. To continue above a lid, attach a pair of levers there and turn the next body 90° relative to the body below. This keeps adjacent joints independent. Unused top mounts can stay bare. Support the upper group from underneath before releasing either latch. Lift the group vertically to rearrange boxes.
+These are unsliced Bambu Studio projects. Estimates use solid mesh volume at 1.27 g/cm³ PETG and 1.24 g/cm³ PLA. Allow extra for purge and any adhesion aids.
 
-## Approval plate and hardware
+- P2S, 0.6 mm nozzle, 0.60 mm line width, 0.30 mm layers including first, three walls, solid infill, supports off, 100% scale. Confirm the correct machine, material and build plate in Studio. The files reference Bambu PLA Matte and PETG HF. Use calibrated profiles for the PLA and dry PETG actually loaded. Prefer unfilled, non-brittle PLA for the spring trial.
+- Keep the saved orientations. The levers and keys print flat so their arms bend in the layer plane. Pins print on their broad heads for round journals and accurate diameters. Axial strength then depends on layer bonding. Inspect the head junction and the short bridge across each cross window. The mounts print on their ends with the keyway vertical. Check the horizontal socket roofs for sag.
+- Preview the fine walls and short bridges. For the small features, try 30–40 mm/s outer walls, 20–25 mm/s bridges and the material profile's cooling and temperature settings. Let parts cool before removal. Remove strings and loose flash. Do not enlarge the holes or sand the detents during comparison. Record any print defects.
 
-Use the P2S with a 0.6 mm nozzle, 0.60 mm extrusion width, 0.30 mm layers and no supports. Open the project in Bambu Studio and confirm your calibrated PETG preset, plate type, 100% scale and sliced paths. The approval and lock projects request PETG HF and solid infill. All approval parts print in one material. The small shells represent the mating geometry. Later PLA bodies may fit differently.
+## Identify the pieces
 
-Supply **eight M2.5 × 8 mm pan or button head screws** for the test, measured under the head. Use screws suitable for a 2.1 mm pilot in plastic, head diameter around 4.9 mm, no countersink. Check the pilot fit gently by hand. Do not use long screws, power drivers or threadlocker. Each 5.1 mm PETG shoulder pin has a 2.8 mm through bore. The nominal screw engagement is 2.9 mm. Stop for splitting, stripping, bottoming out or excessive resistance.
+The two materials can be printed in any colors. The render uses contrasting colors to show each function.
 
-| Test plate part | Count | Identification |
-|---|---:|---|
-| TestBase | 1 | Left, high holes only |
-| TestBox | 1 | Center, low holes only |
-| TestLid | 1 | Right, high and low holes on alternating faces |
-| CamLever | 4 | Flat asymmetric hooks |
-| ShoulderPin | 8 | Small flanged sleeves, printed flange down |
+| Feature | One recessed dot | Two recessed dots |
+|---|---|---|
+| PETG pin head | [5.8 mm](stl/Pin58.stl) | [6.0 mm](stl/Pin60.stl) |
+| PETG key pull tab | [Light, 0.5 mm tooth overlap](stl/KeyLight.stl) | [Firm, 0.8 mm overlap](stl/KeyFirm.stl) |
+| PLA thumb tab | [Light lever](stl/LeverLight.stl) | [Firm lever](stl/LeverFirm.stl) |
+| Inside face of upper PLA edge | [Box, 0.20 mm gap](stl/Box.stl) | [Lid, 0.10 mm gap](stl/Lid.stl) |
 
-1. Let parts cool. Clear any strings and first-layer burrs. Test the free fit of a pin in a lever. The smooth 5.4 mm shaft should rotate freely in the 5.8 mm hole.
-2. At each high pilot on TestBase, orient the lever as in the closed picture, hook above the hole, thumb tab down and right when looking straight at that side. Insert the pin from outside through the lever, flange out, and fit the screw through its center. Seat the pin against the pad. The 3.6 mm shoulder gives the 3 mm lever 0.6 mm total axial freedom. Check free swing. Repeat on the opposite side.
-3. At both low pilots on TestBox and TestLid, install a pin and screw **without** a lever. These are the strikers. Fit the final two levers and pins at the high TestLid pilots. Orient both sides the same way as seen from outside.
-4. **Box to box.** Lift both TestBase tabs counterclockwise about 65°. Seat TestBox directly on TestBase with low pins above the pivots. Confirm full seating first. Press the tabs clockwise one at a time past the crest until the hooks rest around the pins. Reverse to lift off.
-5. **Box to lid.** Substitute TestLid, matching its low pins to the same two levers. Repeat. With this seam closed, rotate TestBox one quarter turn and seat it on TestLid. Lock the upper seam. Check that cycling either pair leaves the other seam locked while the assembly is supported. Keep fingers clear of the moving hooks.
-6. Try ten gentle cycles per joint. Report whether each tab passes the crest with light finger pressure, stays shut and opens by hand. Check for rocking, white stress marks, wall bowing, pin movement and permanent spring set. Stop if any joint binds, requires squeezing the walls, or snaps open. Do not pry it past a hard stop.
+The taller [Base](stl/Base.stl) has the female rim and pivot socket. On the PLA plate the three samples are Base, Box, Lid from left to right. Each is only 26 mm wide. Their sockets are fused to the samples to eliminate adhesive from this test. Each PETG row has two pins followed by two keys. The lower Y row has one-dot parts.
 
-**Approval record** — Direct stack ____ · Lid ____ · Through-lid stack ____ · Release effort ____ · Wear after cycling ____ · Approved for full size ____.
+## Assembly
 
-The plate tests linkage and fit. It does not qualify the adhesive, long-term PETG creep, full-width warpage or load capacity. This is a storage closure. Never carry a stack by the lid or latches.
+Work over a tray. Keep the small clips away from children. Start with **6.0 mm pins, light keys and the light lever**. Change one variable at a time.
 
-## V4 retrofit after approval
+1. **Try each bare pin first.** Insert its plain end from the front of Base. The recessed line on the head should be horizontal, dots above. Align the transverse window by looking through the side of the pad. Back the pin out slightly if needed. A pin that requires forcing fails the fit test.
+2. **Lock the pin.** Slide a key from left to right with dots facing you and the thin spring arm above the straight bar. The bar goes through the pad and pin. The thin arm rides over the top of the pad, behind its raised front cheek. Push until the tooth clears and catches the right edge. Check for the tooth visually, then gently pull the head outward. The bar must block withdrawal. A key that bypasses a missing or partly inserted pin is not a successful test.
+3. **Release deliberately.** Push the head gently inward to unload the key. Lift the protruding right tip just enough to clear the tooth while sliding the pull tab left. Pull the pin straight out. Avoid levering the spring sideways. Repeat with the second key and other diameter. Reject any key that backs out under a light sideways tug without lifting.
+4. **Install the pivot.** Hold the lever against Base, marked face toward you, curved hook up, thumb tab to the right. Insert and key the pin through the lever and socket. Check that the lever swings freely under the head while the pin stays captured.
+5. **Install the striker.** Fit a pin and key directly into Box without a lever. Use matching pin diameters initially. Raise the Base lever counterclockwise about 65°. Stack Box on the Base rim with hooks and pins facing you. Align the cut ends flush and hold the two edges seated by hand. Short samples lack the corner restraint of a complete box.
+6. **Cycle the joint.** Press the thumb tab clockwise past the resistance peak to its lower stop. Check that the hook rests over the striker, resists gentle separation and releases smoothly when the tab is lifted. Do not squeeze the edges together to overcome binding. Stop for cracking, whitening, excess force, loose pins or a key sliding out.
+7. Transfer the striker to Lid and repeat. Repeat with the firm lever. Use 5.8 mm pins to diagnose a tight socket or too much rotational resistance. Their extra clearance can eliminate the over-center feel. Do not accept free rotation alone as a locking pass.
 
-[Retrofit_V5.3mf](Retrofit_V5.3mf) includes one [alignment jig](stl/Jig.stl), two [upper brackets](stl/UpperBracket.stl) and two [lower catch bases](stl/LowerCatchBase.stl). Both base STLs intentionally share the same geometry. The upper gets a lever and shoulder pin. The lower gets a bare shoulder pin. Print the pads flat in PLA compatible with the original shell. The screw pilots face out after assembly.
+## Record before proceeding
 
-1. Empty the V4 box and put it upright on a flat bench. Dry-fit on the left and right sides only. The 36 × 8 mm pads sit against the smooth center bay. The jig wings fit between the two nearest ribs at ±42 mm and clear the rib roots. No part bridges the rib peaks.
-2. Rest the bottom edge of the jig on the same bench as the box, open notch up. Center both wings between the ribs. Hold flat with low-tack tape. The lower window center is 9 mm above the bench. The upper notch center is 71 mm above the bench, 9 mm below the nominal rim. Check the centers on both sides before gluing. The jig window allows 0.15 mm per edge. Center each pad in it.
-3. Dry-fit with temporary tape before bonding. Check that the existing V4 wall is flat and that stacking and the lever path are clear. Verify adhesive compatibility on scrap PLA. Lightly scuff and clean the mating faces following the adhesive maker's instructions. Mask the jig edges and pilot holes. Use a thin, even layer of PLA-compatible two-part adhesive, targeting a 0.15 mm bond line. Avoid squeeze-out into the holes or the jig. Hold the pads without bowing the wall. Remove the jig without shifting the pads and allow the full specified cure.
-4. Install the pins and levers as above. No drilling through the body is required. Inspect for peeling before and after cycling. Retire a joint if a pad moves. Confirm the first full-size lid seats without force before engaging the tabs.
+Try five insertion and removal cycles per pin/key combination. For each promising latch combination, try ten initial cycles and then 50 cycles on each edge. Inspect the tooth, window, lever root and pin heads after every ten. Leave the best unloaded sample closed overnight and recheck for a permanent set or easier unintended opening. These are screening tests, not a lifetime rating.
 
-## Full-size files on hold
+| Edge | Pin / key / lever dots | Head retained and key stayed seated? | Rotation and closing effort | Cycles completed / wear |
+|---|---|---|---|---|
+| Box | | | | |
+| Lid | | | | |
 
-[Ornament80_V5.3mf](Ornament80_V5.3mf) contains five PLA plates. The body and lid have reinforced, ramped mounting pads with blind pilots. Attach replaceable PETG pins at the catch stations. Print the shells upright, flat parts on their broad faces and pins flange down. Check sliced pilot roofs for short bridging and the rim for warping. The 80 mm nominal height falls between 0.30 mm layers. Inspect the final height in Studio.
+Report the combinations, print defects, hand force, positive over-center feel, pin migration, intentional removal and any stress marks. Advance only after both connections lock and release repeatedly by hand without drift, damage or excessive resistance. If neither passes, keep this at Stage 1.
 
-| Plate | Part | PLA estimate |
-|---|---|---:|
-| 1 | [Integrated medium body](stl/Body_V5.stl) | 374.8 g |
-| 2 | [Universal lid](stl/Lid_V5.stl) | 216.9 g |
-| 3 and 4 | [Three dividers each](stl/Divider.stl) | 101.2 g each plate |
-| 5 | [Label](stl/Label.stl) | 1.8 g |
-| All five | One complete 16-cell set before locks | 795.8 g |
+## Mechanical design and limits
 
-For the printed V4 box skip plates 1, 3 and 4. Use plate 2 and the retrofit set after approval. Print plate 5 only if needed. The jig and four pads use about 10.7 g PLA. The lid plus retrofit uses approximately 227.6 g PLA.
+- **Captive pin.** Both solid journal sizes share a 10.2 mm head. The 6.0 mm journal offers about 7% more gross cross-sectional area than 5.8 mm, before the slot. This is a geometric comparison only. A 2.4 × 1.8 mm PETG crossbar passes through the 3.0 × 2.4 mm aligned windows. Its broad shoulder and hooked tip block sliding in opposite directions. The key carries axial withdrawal load. Its separate 1.2 mm spring arm only keeps it in position.
+- **PLA socket.** The pad is 7.8 mm deep with a 2.4 mm front reinforcing cheek and 6.2 mm bore. The lever bore is 6.3 mm. A 3.6 mm nominal under-head space gives the 3.0 mm lever 0.6 mm axial freedom before pin float. V5 screw holes and shoulder sleeves are incompatible with V6.
+- **PLA lever.** A longer 1.8 mm curved arm returns to a rounded root farther left. A separate stop finger limits closing travel. The spring arc extends about 68° from its nominal start to the crest, versus 44° in V5. At the centered 6 mm striker the modeled crest travel falls from 0.55 mm to 0.41 or 0.50 mm. The longer arm and lower travel aim to reduce bending strain. The closed pocket has about 0.11 mm nominal clearance to limit sustained PLA bending. No force, fatigue or elastic recovery rating is implied.
+- **Clearance sensitivity.** With both 6 mm pins, the sum of two socket radial gaps and one lever radial gap is 0.35 mm. Subtracting this conservative play allowance leaves approximately 0.06 and 0.15 mm of modeled over-center travel. Printed tolerances and edge movement can consume those margins. With two 5.8 mm pins the allowance can exceed the crest on both levers.
+- **Compatibility.** Using millimeters per side, fit 0.20, lidfit 0.10, mount 0.20, cross 0.20 and tagfit 0.35 remain unchanged. The test edges use the original 3 mm engagement and 0.6 mm lead-ins. Each upper pivot stays 6 mm below the seating plane and each striker 9 mm above the mating base. The 15 mm center distance is independent of box height.
+- **Future integration only.** Retain two opposing side stations, lower catches and upper latches per body. The flat pad back fits between the V4 center ribs, clear of the front label. Reserve 0.15 mm for glue in the later retrofit. The larger pads require a revised jig. Do not use the V5 jig. For an intermediate lid keep the upper pair on the perpendicular faces and turn the next box 90°. Each seam uses its own hardware. No full-size or multi-joint assembly is included or physically validated here.
 
-[Locks_V5.3mf](Locks_V5.3mf) supplies two [cam levers](stl/CamLever.stl) and four [shoulder pins](stl/ShoulderPin.stl), about 2.3 g PETG. Use one set and four screws per fully equipped module, including a lid carrying an upper pair. For one active seam use two pivot pins on the lower module and two striker pins on the upper. Fit additional lower pins for interchangeability. Two sets fully equip one box and lid. The approval plate uses approximately **97.2 g PETG**. Estimates use solid volumes at 1.24 g/cm³ PLA and 1.27 g/cm³ PETG. Allow for purge and waste. Actual consumption and time require slicing.
+## Digital checks and source
 
-## Dimensions and compatibility
+The verifier reopens the 3MF projects and STLs, checks mesh volumes, dimensions, plate spacing, positive key stops, pin and head capture, seating gaps and motion at half-degree intervals. The closing path includes intentional spring interference around 27°. The free-profile sweep leaves 1.65 mm between adjacent lever envelopes at the shortest proposed 27 mm station spacing. Actual clearance during elastic deformation and operation of stacked joints needs later physical confirmation.
 
-All measurements are in mm. The production body is 234.9 × 232.9 × 80 and the lid is 234.9 × 234.9 × 21 before removable hardware. The taller lid accommodates the second locking plane. Closed height is 98. Each body adds 77 and each intermediate lid adds 18. The installed screw heads extend beyond the original 235 envelope. Allow about 249 across each equipped axis, including 1.65 high screw heads, plus finger space. The printed shell and mounts stay within the original footprint limit. With no module above, the free hooks can project above the rim. Leave clearance or remove the unused levers.
-
-| Parameter | Per side |
-|---|---:|
-| Body stacking fit | 0.20 |
-| Independent lidfit | 0.10 |
-| Divider mount | 0.20 |
-| Divider cross | 0.20 |
-| Label tagfit | 0.35 |
-
-The 228 socket, 227.60 body plug, 227.80 lid plug, 3 engagement and 0.6 lead-ins remain common. The upper pivot axis is 6 below the bearing plane. The lower strike axis is 9 above the base. This fixes the seated pin pitch at 15 regardless of module height. The lever runs outside the 3.45-deep mounting pad. A 0.3 nominal gap separates each face from the adjacent bearing surface in the centered model.
-
-The original 222.6 × 69.6 × 1.8 dividers use guide pairs 1–5 at 55.8, 74.4, 111.6, 148.8 and 167.4 from the inside edge. Use position 3 for four cells, 2 and 4 for nine, or 1, 3 and 5 for sixteen on each axis. Mix positions for unequal cells. Insert one direction slots up, then cross strips slots down. Slide the label into the front track from above. Keep contents below divider tops.
-
-## Validation and editable source
-
-[Validation output](Validation.txt) covers watertight single-volume STLs, reimported project geometry, plate bounds and separation in a 256 mm cube, divider and stacking fit, V4 contact surfaces, jig clearance and opposed lever travel. The model checks a 27 mm station pitch for future shallow compatibility using hardware envelopes alone. No shallow or deep body has been generated.
-
-The 1° motion sweep gives about 0.07 nominal clearance in the pocket, a 0.55 radial deflection demand at 23° and 4.40 free clearance at 65°. The 0.55 is intentional interference at the spring crest before pivot play. The hook has to flex there. The rigid lever sweeps have 1.50 minimum separation at 27 pitch. These checks do not predict closing force, elastic recovery or fatigue. Physical approval remains pending. No full-size parts have been printed here.
-
-Use Python 3.12 in this folder. Shell and approved fits are in design.py, lock geometry and plate layouts in locks.py, and project packaging in export.py. The optional rendering step requires Blender 4.3 with Cycles. Run the following in order.
+Use Python 3.12 in this folder. The geometry helpers are in design.py, Stage 1 parameters and layouts in v6.py, and project writer in export.py. The last two commands are optional for renderings and require Blender 4.3 with Cycles.
 
 ```sh
 python -m pip install -r requirements.txt
-python locks.py
-python verify_v5.py > Validation.txt
+python v6.py
+python verify_v6.py > Validation.txt
 python preview.py
 python sheet.py
 ```
 
-The GitHub archive folder holds the complete V4 release and earlier versions.
+The GitHub archive folder contains V5 and the earlier snapshots. The V6 ZIP contains only Stage 1 assets.

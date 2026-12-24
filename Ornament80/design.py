@@ -1,4 +1,4 @@
-"""Ornament 80 • millimetres. Run from this directory."""
+"""Shared V4 dimensions and geometry helpers • millimetres. Run from this directory."""
 import numpy as np, trimesh as tr, manifold3d as md
 from pathlib import Path
 M=md.Manifold
@@ -83,17 +83,3 @@ def add(name,m):
  assert a.is_volume and a.body_count==1 and max(a.extents)<256 and a.bounds[0,2]>=-1e-5,name
  parts[name]=a
 Path('stl').mkdir(exist_ok=True)
-body=box()
-cover=lid()
-div=strip(inside-2*end,D,stations)
-assert (body ^ cover.translate((0,0,H-eng))).volume()<1e-5
-assert (body ^ body.translate((0,0,H-eng))).volume()<1e-5
-grid=[]
-for x in stations:
- grid.extend([div.rotate((90,0,0)).translate((0,x+blade/2,floor+D/2)),
- div.rotate((-90,0,90)).translate((x+blade/2,0,floor+D/2))])
-assert (body ^ union(grid)).volume()<1e-5
-assert abs(union(grid).volume()-len(grid)*div.volume())<.001
-# Check both lid interfaces and the production label at its stop.
-assert (cover ^ body.translate((0,0,12-eng))).volume()<1e-5
-assert (body ^ block(60,card,20,0,-W/2-card/2-tagfit,H/2-10)).volume()<1e-5

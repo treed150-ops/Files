@@ -1,22 +1,29 @@
 from PIL import Image,ImageDraw,ImageFont
 from matplotlib.font_manager import FontProperties,findfont
-img=Image.new('RGB',(1920,1490),'#F6F5EE')
-draw=ImageDraw.Draw(img)
-ink='#143D39'
-def label(x,y,t,size=32,c=ink,b=False):
- draw.text((x,y),t,font=ImageFont.truetype(findfont(FontProperties(family='DejaVu Sans',weight='bold' if b else 'normal')),size),fill=c)
-label(60,40,'Ornament80   /   Modular latch',58,b=True)
-label(1400,67,'V5    •    APPROVAL REVIEW',30,'#A94C26',True)
-draw.line((60,141,1850,141),fill=ink,width=3)
-items=[('Open','01   Release','Lift the tab through 65°.'),('Closed','02   Lock','Press down past the cam crest.'),('Retrofit','03   Retrofit','Center the jig between the ribs.'),('Exploded','04   V4 conversion','Keep the printed body and dividers.'),('Assembly','05   Medium with lid','Closed height 98 mm.'),('Stacked','06   Independent joints','Turn 90° above an intermediate lid.')]
-for i,(name,title,cap) in enumerate(items):
- x=60+610*(i%3)
- y=182+650*(i//3)
- pic=Image.open(name+'.png').convert('RGBA')
- pic=pic.crop(pic.getbbox())
- pic.thumbnail((560,458),Image.Resampling.LANCZOS)
- img.paste(pic,(x+(560-pic.width)//2,y+(458-pic.height)//2),pic)
- label(x,y+485,title,34,b=True)
- label(x,y+540,cap,26)
+paper='#F8F6EF'
+ink='#153C39'
+img=Image.new('RGB',(1840,1200),paper)
+d=ImageDraw.Draw(img)
+def label(x,y,text,size,b=False,c=ink):
+ f=ImageFont.truetype(findfont(FontProperties(family='DejaVu Sans',weight='bold' if b else 'normal')),size)
+ d.text((x,y),text,font=f,fill=c)
+def put(name,x,y,w,h):
+ m=Image.open(name+'.png').convert('RGBA')
+ m=m.crop(m.getbbox())
+ m.thumbnail((w,h),Image.Resampling.LANCZOS)
+ img.paste(m,(x+(w-m.width)//2,y+(h-m.height)//2),m)
+label(64,38,'Ornament80   /   Screw-free latch',54,True)
+label(1330,62,'V6     STAGE 1     •     FIT TEST',27,True,'#A44727')
+d.line((64,134,1776,134),fill=ink,width=3)
+put('Exploded',32,183,980,695)
+put('Closed',1070,165,700,360)
+put('Open',1070,637,700,360)
+label(64,910,'Assembly order',36,True)
+label(64,972,'1   Place the orange lever on the lower socket.',29)
+label(64,1020,'2   Insert the dark pins with the grooves horizontal.',29)
+label(64,1068,'3   Slide each gold key in from the left until it catches.',29)
+label(1090,545,'Closed   /   Tab down',32,True)
+label(1090,1018,'Open   /   Tab lifted 65°',32,True)
+label(1090,1094,'PLA body and lever   •   PETG pins and keys',28)
 img.save('Review.png')
-img.resize((768,596)).save('/tmp/look5.png')
+img.resize((736,480)).save('/tmp/final6.png')

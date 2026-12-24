@@ -4,7 +4,7 @@ for name,items,target,direction,span in json.load(open(sys.argv[-1])):
  bpy.ops.wm.read_factory_settings(use_empty=True)
  sc=bpy.context.scene
  sc.render.engine='CYCLES'
- sc.cycles.samples=8
+ sc.cycles.samples=10
  sc.cycles.use_denoising=False
  sc.cycles.max_bounces=3
  sc.render.resolution_x=1200
