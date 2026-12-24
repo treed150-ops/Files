@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<defs>
+<linearGradient id="metal" x2="1" y2=".7"><stop stop-color="#879698"/><stop offset=".48" stop-color="#fcfcf3"/><stop offset="1" stop-color="#92a3a8"/></linearGradient>
+<g id="pad"><circle r="42" fill="#102b30"/><circle r="40" fill="url(#metal)"/><rect x="-16" y="51" width="32" height="16" rx="8" fill="#102b30"/><rect x="-16" y="46" width="32" height="16" rx="8" fill="#47847b"/></g>
+<g id="bolt"><circle r="18" fill="#102b30"/><circle r="14" fill="#647879"/><path d="M-7 0H7M0 -7V7" stroke="#233638" stroke-width="4"/></g>
+</defs>
+<rect width="100%" height="100%" fill="#f6f2e9"/>
+<g font-family="sans-serif" fill="#183b3a">
+<text x="100" y="67" font-size="34" font-weight="bold">Magnetic key rail</text><text x="900" y="65" text-anchor="end" font-size="18">200 × 40 × 14 mm</text>
+<rect x="100" y="134" width="800" height="160" rx="80" fill="#123334"/>
+<rect x="100" y="124" width="800" height="160" rx="80" fill="#25605b"/>
+<use href="#bolt" x="140" y="204"/><use href="#bolt" x="860" y="204"/>
+<use href="#pad" x="236" y="188"/><use href="#pad" x="412" y="188"/><use href="#pad" x="588" y="188"/><use href="#pad" x="764" y="188"/>
+<g transform="translate(236 295) rotate(14)">
+<path d="M-15 0V74H-9V87H1V98H14V0" fill="#b87c30"/>
+<rect x="-31" y="-12" width="62" height="49" rx="15" fill="#dfaa55"/><circle r="8" fill="#143d39"/>
+</g>
+<circle cx="236" cy="246" r="49" stroke="url(#metal)" stroke-width="9" fill="none"/>
+<path d="M412 254V352H479M764 188L808 232V410H479" stroke="#ad7941" fill="none" stroke-width="2"/>
+<text x="485" y="345" font-size="18">Ring support</text><text x="485" y="402" font-size="18">Ø20 × 5 mm magnet</text>
+<text x="100" y="477" font-size="17" letter-spacing="2">FRONT VIEW</text><text x="900" y="477" font-size="17" text-anchor="end">44 mm between stations</text>
+</g></svg>
