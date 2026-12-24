@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="625" viewBox="0 0 960 625">
+<rect width="960" height="625" fill="#eeeae1"/>
+<g font-family="sans-serif" fill="#29362e">
+<text x="55" y="60" font-size="34" font-weight="bold">Outdoor hide-a-key</text>
+<text x="905" y="59" font-size="18" text-anchor="end">124 × 50 × 20 mm assembled</text>
+<g transform="translate(300 210) scale(3.8)">
+<rect x="-59" y="-19" width="118" height="44" rx="8" fill="#333b30"/>
+<rect x="-59" y="-22" width="118" height="44" rx="8" fill="#606b51"/>
+<rect x="-47" y="-17" width="94" height="34" rx="4" fill="#212920"/>
+<rect x="-47" y="-14" width="94" height="31" rx="4" fill="#394333"/>
+<g stroke="#c19755" stroke-width="1.1" fill="#161f18"><circle cx="-54" r="2.05"/><circle cx="54" r="2.05"/></g>
+<g transform="translate(-23 1)" fill="#d9b675"><path d="M7 -4H56L60 0 56 4H52L49 1 46 4H41L37 0 33 4H7Z"/><circle r="12"/><circle cx="-5" r="3" fill="#394333"/><path d="M11 -2H54" stroke="#9c7740"/></g></g>
+<g transform="translate(300 465) scale(3.8)">
+<rect x="-61.9" y="-22" width="123.8" height="49.8" rx="10.9" fill="#323a2e"/>
+<rect x="-61.9" y="-24.9" width="123.8" height="49.8" rx="10.9" fill="#606b51"/>
+<rect x="-59.4" y="-22.4" width="118.8" height="44.8" rx="8.4" fill="#434e3b"/>
+<rect x="-49.5" y="-19.5" width="99" height="39" rx="6.5" fill="none" stroke="#1c221c" stroke-width="2.6"/>
+<circle cx="-54" r="1.8" fill="#eeeae1"/><circle cx="54" r="1.8" fill="#eeeae1"/></g>
+<g font-size="22" font-weight="bold"><text x="585" y="172">Key compartment</text><text x="585" y="427">Overlapping cover</text></g>
+<g font-size="17"><text x="585" y="207">94 × 34 × 10 mm inside</text><text x="585" y="235">Two magnets on the back</text><text x="585" y="462">Continuous foam gasket</text><text x="585" y="490">Two M3 stainless screws</text></g>
+</g></svg>
