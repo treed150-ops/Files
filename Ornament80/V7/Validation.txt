@@ -1,0 +1,27 @@
+BASE single watertight volume, print envelope [65.   17.    9.85]
+BOX single watertight volume, print envelope [65.   17.   10.83]
+LID single watertight volume, print envelope [65.   12.   10.83]
+PLA 12.761 g before supports, brim and purge
+Paddle_L single watertight volume, print envelope [38.    15.67  20.708]
+Paddle_S single watertight volume, print envelope [38.    15.67  20.708]
+Paddle_T single watertight volume, print envelope [38.    15.67  20.708]
+PETG 5.221 g before supports, brim and purge
+BOX gap 0.2 engagement 3.0, axle diameter 4.66
+LID gap 0.1 engagement 3.0, axle diameter 4.66
+L bore 5.24 throat 4.36 nominal spread per jaw 0.15
+S bore 5.04 throat 4.16 nominal spread per jaw 0.25
+T bore 4.84 throat 3.96 nominal spread per jaw 0.35
+Angle 0 deg: equivalent vertical lip relief 0 mm
+Angle 1 deg: equivalent vertical lip relief 0 mm
+Angle 2 deg: equivalent vertical lip relief 0.01 mm
+Angle 3 deg: equivalent vertical lip relief 0.2 mm
+Angle 4 deg: equivalent vertical lip relief 0.38 mm
+Angle 5 deg: equivalent vertical lip relief 0.39 mm
+Angle 6 deg: equivalent vertical lip relief 0.4 mm
+Angle 7 deg: equivalent vertical lip relief 0.39 mm
+Angle 8 deg: equivalent vertical lip relief 0.38 mm
+Angle 9 deg: equivalent vertical lip relief 0.3 mm
+Angle 10 deg: equivalent vertical lip relief 0.14 mm
+Angle 11 deg: equivalent vertical lip relief 0 mm
+Shallow 27 mm pitch: 2.615 mm between swept paddle bounds
+Geometric checks only. Snap force, strain, release, wear and security need physical testing.

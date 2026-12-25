@@ -1,0 +1,33 @@
+"""Ornament 80 • millimetres. Run from this directory."""
+import numpy as np, trimesh as tr, manifold3d as md
+from pathlib import Path
+M=md.Manifold
+W,H,R=228.,80.,5.
+wall,floor,rib=2.4,2.4,1.8
+eng,fit,lead=3.,.20,.60
+lidfit=.10  # Independent lid underside clearance per side
+blade,mount,cross,end=1.8,.20,.20,.30
+card,tagfit=1.2,.35
+inside=W-2*wall
+D=round((H-eng-floor-5)/.6)*.6
+stations=[inside*f for f in (-.25,-1/6,0,1/6,.25)]
+def block(w,d,h,x=0,y=0,z=0):
+ return M.cube((w,d,h)).translate((x-w/2,y-d/2,z))
+def union(parts):return M.batch_boolean(parts,md.OpType.Add)
+def ramp(w,y,z,p): # flared shelf, front faces -Y
+ return M.batch_hull([block(w,.4,.1,0,y+.2,z-p-.1),block(w,p+.4,.1,0,y+.2-p/2,z)])
+def skin(w,*levels):
+ pts=[]
+ for z,o in levels:
+  for j in range(4):
+   for a in np.linspace(j*np.pi/2,(j+1)*np.pi/2,13):
+    pts.append([(1 if j in [0,3] else -1)*(w/2-R)+(R+o)*np.cos(a),
+                (1 if j<2 else -1)*(w/2-R)+(R+o)*np.sin(a),z])
+ return M.hull_points(np.array(pts))
+def shell(w,h,c,base=True):
+ s=h-eng
+ outer=union([skin(w,(0,-c-lead),(lead,-c)),skin(w,(lead,-c),(eng,-c)),
+  skin(w,(eng,-c),(eng+c,0)),skin(w,(eng+c,0),(s-rib,0)),
+  skin(w,(s-rib,0),(s,rib)),skin(w,(s,rib),(h,rib))])
+ return outer-union([skin(w,(floor if base else -1,-wall),(s,-wall)),
+  skin(w,(s,0),(h-lead,0)),skin(w,(h-lead,0),(h,lead),(h+1,lead))])

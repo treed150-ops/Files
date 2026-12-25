@@ -1,6 +1,6 @@
-# Ornament80 V7 • Visual approval
+# Ornament80 V7 • Physical latch trials
 
-**Concept only.** No V7 print files or test plates have been created. The [approved V4 release](archive/Ornament80_V4.zip) remains unchanged. [V6](archive/Ornament80_V6.zip) is archived. V7 uses a new snap-down paddle without the rotary cam, separate pin or key.
+**Visual design approved.** [Print the two V7 test plates and follow the illustrated guide](V7/README.md). Full-size production and retrofit mounts remain on hold. The [approved V4 release](archive/Ornament80_V4.zip) remains unchanged. [V6](archive/Ornament80_V6.zip) is archived. V7 uses a new snap-down paddle without the rotary cam, separate pin or key.
 
 ![Mechanism](V7/Latch.png)
 
@@ -29,4 +29,4 @@ The 12 mm V4 lid carries paddles on the sides and catches on the perpendicular f
 - The 0–90° rigid sweep sampled every 2° leaves approximately 2.6 mm between adjacent paddle envelopes at the shortest proposed 27 mm stack pitch. The same seam geometry is intended for 30, 80 and 120 mm heights. Only medium boxes were rendered.
 - The [center section](V7/Lip.png) shows the closed engagement and about 0.4 mm of local vertical relief needed during release. Snap force, clip retention, long-term fatigue, bond strength and real print clearances remain untested. The latch is intended for storage, without a carrying or load rating.
 
-Approval at this stage covers the appearance, upper-to-lower orientation and proposed operation only.
+The latch must pass physical testing before production work begins.
