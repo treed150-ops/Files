@@ -1,0 +1,48 @@
+Body120 [244.86 232.9  120.  ] True
+Body30 [244.86 235.    30.  ] True
+Body80 [244.86 232.9   80.  ] True
+Catch [36.    7.4   7.33] True
+Divider120 [222.6 109.8   1.8] True
+Divider30 [222.6  19.8   1.8] True
+Divider80 [222.6  69.6   1.8] True
+Jig [81.6 75.1  3. ] True
+Label [60.  20.   1.2] True
+Paddle_S [38.    15.67  20.708] True
+Rail [38.    5.5   8.31] True
+Universal_Lid [244.86 242.9   12.  ] True
+S STL byte identity confirmed. No remeshing of printed paddle.
+plates/01_Retrofit_PLA.3mf 1 Jig and mounts minimum model edge margin 51.20 mm
+plates/02_Universal_Lid_PLA.3mf 1 Universal_Lid minimum model edge margin 5.57 mm
+plates/03_S_Pair_PETG.3mf 1 One connection minimum model edge margin 77.00 mm
+plates/04_Bodies_PLA.3mf 1 Body80 minimum model edge margin 5.57 mm
+plates/04_Bodies_PLA.3mf 2 Body30 minimum model edge margin 5.57 mm
+plates/04_Bodies_PLA.3mf 3 Body120 minimum model edge margin 5.57 mm
+plates/05_Dividers_PLA.3mf 1 30 set minimum model edge margin 16.70 mm
+plates/05_Dividers_PLA.3mf 2 80 A minimum model edge margin 16.70 mm
+plates/05_Dividers_PLA.3mf 3 80 B minimum model edge margin 16.70 mm
+plates/05_Dividers_PLA.3mf 4 120 A minimum model edge margin 14.10 mm
+plates/05_Dividers_PLA.3mf 5 120 B minimum model edge margin 14.10 mm
+plates/05_Dividers_PLA.3mf 6 120 C minimum model edge margin 14.10 mm
+plates/05_Dividers_PLA.3mf 7 Label minimum model edge margin 98.00 mm
+Jig clears V4 ribs, flare and both pads during outward removal.
+Seat at 30 mm, plug clearance 0.2 socket 228, lead-in 0.6
+30 divider height 19.8 freeboard 4.8 mm. All stations and installed card clear.
+Seat at 80 mm, plug clearance 0.2 socket 228, lead-in 0.6
+80 divider height 69.6 freeboard 5.0 mm. All stations and installed card clear.
+Seat at 120 mm, plug clearance 0.2 socket 228, lead-in 0.6
+120 divider height 109.8 freeboard 4.8 mm. All stations and installed card clear.
+Seat at 12 mm, plug clearance 0.1 socket 228, lead-in 0.6
+30 stack checks passed for 30, 80, 120, retrofit and lid above
+80 stack checks passed for 30, 80, 120, retrofit and lid above
+120 stack checks passed for 30, 80, 120, retrofit and lid above
+80 stack checks passed for 30, 80, 120, retrofit and lid above
+Above-lid quarter-turn passed.
+Both axle ends on measured side are 4.66 mm on all four modules.
+Shallow: 0 to 90 degrees at 2 degree increments. Independent paddle Z clearance 2.615 mm.
+16 mm spherical fingertip and 9 x 2 mm reach probe clear lower closed hardware during approach and swing.
+Lower paddle open at 78 degrees blocks finger path. Release upper first, or close lower before accessing upper.
+Shallow labels and perpendicular lid joints clear. Intentional elastic lip passage from prior coupon tests retained.
+Digital checks only. No fatigue, adhesion or strength qualification.
+Archived V4 mesh clears jig, pads and lid. Original divider and label STLs match byte for byte.
+The thin reach probe also clears an adjacent latch opened to 60, 78 or 90 degrees.
+Opposed S paddle check at each actual module station passed outside the designed snap transient.
