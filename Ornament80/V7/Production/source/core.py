@@ -43,13 +43,9 @@ def holder(y,z,clearance=tagfit):
                block(3.6,1.2,18,i*(a-.6),y-p+.6,z)])
  return union(bits)
 def lid(w=W,c=lidfit):
- # supported peripheral ring and two pinch handles inside the bearing line
+ # Peripheral stacking ring and four reinforcement ribs
  m=shell(w,12,c)
  if w>100:
-  for i in [-1,1]:
-   m+=block(46,3,6,0,i*84,floor)
-   for x in range(-20,21,4):
-    m+=block(1.2,4.2,6,x,i*84,floor)
   for x in [-42,42]:
    m+=block(1.8,inside+.4,3,x,0,floor)
    m+=block(inside+.4,1.8,3,0,x,floor)

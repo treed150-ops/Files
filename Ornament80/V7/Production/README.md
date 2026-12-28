@@ -1,5 +1,7 @@
 # Ornament80 V7 | Standard latch
 
+**Lid revision.** Both internal pinch handles and their textured ridges have been removed. The 2.4 mm deck, four reinforcement ribs, rim, rails and catches are unchanged. Estimated savings are 2.29 g PLA per lid.
+
 **Start with the [illustrated V4 installation guide](Retrofit.md).** Projects 01–03 complete an existing medium box. The retrofit ZIP contains those projects and their individual meshes. The production ZIP includes the entire range, source and validation. All dimensions are in mm.
 
 ![CAD views of the three bodies and lid](Range.png)
@@ -34,7 +36,7 @@ All estimates are **unsliced**. Values are per plate. Repeat only the plates nee
 | Project | Plate | Parts | g | minutes |
 |---|---|---|---:|---:|
 | 01 PLA | 1 | Jig and four mounts | 11.04 | 27–43 |
-| 02 PLA | 1 | Universal lid | 191.78 | 240–374 |
+| 02 PLA | 1 | Universal lid | 189.49 | 238–370 |
 | 03 PETG | 1 | Two S paddles | 3.48 | 15–24 |
 | 04 PLA | 1 | Medium | 374.48 | 464–725 |
 | 04 PLA | 2 | Shallow | 240.00 | 299–467 |

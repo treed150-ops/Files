@@ -156,3 +156,17 @@ for a in [0,6,12,78,90]:
  if not (0<a<12):
   for h,m in [*boxes.items(),(80,retro)]:clear(pair(flip(p,a),h-eng),m)
 print('Opposed S paddle check at each actual module station passed outside the designed snap transient.')
+
+# Check the exported lid independently of the lid generator.
+cap_mesh=parts['Universal_Lid']
+assert cap_mesh.is_watertight and cap_mesh.is_volume
+eq(cap_mesh.extents,[244.86,242.9,12])
+cap_solid=solid(cap_mesh)
+for sign in (-1,1):
+ clear(cap_solid,block(46,4.2,6,0,sign*84,floor+.001))
+ for rib_check in (block(1.8,inside,3,42*sign,0,floor),
+                   block(inside,1.8,3,0,42*sign,floor)):
+  assert (rib_check-cap_solid).volume()<.001
+assert abs(cap_mesh.volume-152817.95334)<.01
+print('Watertight lid, four full ribs, both handle and ridge regions empty above the 2.4 mm deck.')
+print('Lid volume %.2f mm³, unsliced PLA %.2f g.'%(cap_mesh.volume,cap_mesh.volume*.00124))

@@ -46,3 +46,9 @@ Digital checks only. No fatigue, adhesion or strength qualification.
 Archived V4 mesh clears jig, pads and lid. Original divider and label STLs match byte for byte.
 The thin reach probe also clears an adjacent latch opened to 60, 78 or 90 degrees.
 Opposed S paddle check at each actual module station passed outside the designed snap transient.
+Watertight lid, four full ribs, both handle and ridge regions empty above the 2.4 mm deck.
+Lid volume 152817.95 mm³, unsliced PLA 189.49 g.
+STL comparison against 570d2e2 using Boolean differences
+Added volume 0 mm³. Removed exactly two solids of 923.04 mm³ each.
+X ±23, Y centered at ±84 with half-width 2.1, Z 2.4–8.4 mm.
+No changes outside the textured handle footprints. Rim, hinge rails, catches and mating surfaces unchanged.

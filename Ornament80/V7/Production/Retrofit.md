@@ -5,10 +5,10 @@ Keep your existing 80 mm body, divider grid and card. Print one copy of each pro
 | Bambu Studio project | Contents | Unsliced mass | Unsliced time |
 |---|---|---:|---:|
 | 01_Retrofit_PLA | One reusable jig, two rails, two catches | 11.04 g | 27–43 min |
-| 02_Universal_Lid_PLA | One lid with integrated hardware | 191.78 g | 240–374 min |
+| 02_Universal_Lid_PLA | One lid with integrated hardware | 189.49 g | 238–370 min |
 | 03_S_Pair_PETG | Two approved S paddles | 3.48 g | 15–24 min |
 
-Allow roughly 203 g PLA and 3.5 g PETG plus supports, brim, purge and waste. Combined unsliced time is 4 h 42 min to 7 h 21 min.
+Allow roughly 201 g PLA and 3.5 g PETG plus supports, brim, purge and waste. Combined unsliced time is 4 h 40 min to 7 h 17 min.
 
 ## Before printing
 
