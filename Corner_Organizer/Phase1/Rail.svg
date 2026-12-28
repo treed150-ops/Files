@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="440" viewBox="0 0 1050 440">
+<rect width="1050" height="440" fill="#f0f5f4"/>
+<g font-family="sans-serif" fill="#20313b" font-size="19">
+<text x="40" y="46" font-weight="bold" font-size="24">02   /   Removable rail     •     proposed joint section, mm</text>
+<g stroke="#20313b" stroke-width="2">
+<rect x="178" y="77" width="60" height="90" rx="9" fill="#30434b"/>
+<path d="M172 167H244V220H256V280H160V220H172Z" fill="#58737a"/>
+<path d="M180 280H236V333H227V358H236V380H180V358H189V333H180Z" fill="#58737a"/>
+<path d="M38 280H177V330H38ZM239 280H258V330H239Z" fill="#b8d1d1"/>
+<path d="M160 335H188V356H160Z M228 335H255V356H228Z" fill="#07937c"/>
+<path d="M245 116H340M260 246H340M264 304H340M260 346H340" fill="none" stroke="#007a71"/>
+</g>
+<text x="350" y="122">6 × 9 top rail</text><text x="350" y="252">Ø9.6 foot</text><text x="350" y="310">5 deck</text><text x="350" y="352">U-clip in groove</text>
+<path d="M730 138H840V187H743A44 44 0 1 0 743 275H840V324H730A93 93 0 0 1 730 138" fill="#07937c"/>
+<circle cx="730" cy="231" r="39" fill="#58737a"/>
+<path d="M960 231H805L821 220M805 231L821 242" fill="none" stroke="#20313b" stroke-width="4"/>
+<text x="614" y="105">Below the shelf</text><text x="635" y="368">Slide on from inside</text>
+<text x="40" y="416" fill="#007a71">Schematic only   /   Upright shortened. Clip retention and local rib clearance need a separate trial.</text>
+</g></svg>
