@@ -1,0 +1,35 @@
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle,FancyBboxPatch,Polygon
+fig=plt.figure(figsize=(12,6),facecolor='#f4f6f4')
+ink='#192b33';teal='#08796e';gray='#bac6c7';gold='#b77125'
+a=fig.add_axes([0,.04,1,.86]);a.set(xlim=(-20,132),ylim=(-12,55),aspect='equal');a.axis('off')
+def rect(x,y,w,h,c):a.add_patch(Rectangle((x,y),w,h,color=c,lw=0))
+def tx(x,y,t,c=ink,s=12):a.text(x,y,t,color=c,fontsize=s,va='center')
+def rail(x,z,w,h,c):a.add_patch(FancyBboxPatch((x,z),w,h,boxstyle='round,pad=0,rounding_size=1.4',fc=c,ec='none'))
+def dim(x,y,z,t):
+ a.annotate('',(x,y),(x,z),arrowprops={'arrowstyle':'<->','color':teal})
+ a.text(x,(y+z)/2,t,color=teal,backgroundcolor='#f4f6f4',rotation=90,ha='center',va='center',weight='bold')
+fig.text(.045,.925,'REV C     /     Rail heights and concealed fastening',fontsize=20,color=ink,weight='bold')
+for x in (9,42):
+ rect(x-2.9,27.5,5.8,17,ink);rect(x-4.1,0,8.2,27.5,teal)
+rail(0,44,51,6,ink);rail(0,22.5,51,5,teal);rect(0,-5,51,5,gray)
+dim(-10,0,50,'50 mm');dim(58,0,25,'25 mm')
+tx(14,36,'16.5 open');tx(14,11,'22.5 open');tx(10,-9,'Front elevation   /   partial')
+x=82
+rect(x-2.5,-5.25,5,33,ink);rect(x-2.9,27.5,5.8,21,ink)
+a.add_patch(Polygon([(x-3.95,27.5),(x+3.95,27.5),(x+2.9,28.9),(x-2.9,28.9)],color=ink))
+rail(x-3.9,44,5,6,ink)
+for q in [-4.1,2.8]:rect(x+q,0,1.3,27.5,teal)
+for q in [-11,2.75]:rect(x+q,-5,8.25,5,gray)
+rect(x-1.75,-7.6,3.5,2.35,ink);rect(x-2.5,-9.1,5,1.5,ink)
+rect(x-7,-7.4,5.05,2,gold);rect(x+1.95,-7.4,1.85,2,gold)
+tx(92,47,'Upper rail   /   5 × 6')
+tx(92,37,'Ø5.8 upright')
+tx(92,26,'Lower rail   /   5 × 5',teal)
+tx(92,19,'Ø8.2 sleeve',teal)
+tx(92,13,'Ø5 stem inside Ø5.6 bore')
+tx(92,5,'0.30 radial trial gap')
+tx(96,-2,'5 mm deck')
+tx(96,-7,'Slide clip inward to release',gold,10)
+fig.text(.05,.024,'Section through one of six uprights. Colors identify parts. All printed pieces are black PETG.',fontsize=11,color=ink)
+fig.savefig('Section.png',dpi=160)
