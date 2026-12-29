@@ -1,0 +1,14 @@
+Single watertight solid, positive winding and nonzero facets. Installed bounds (mm) [[-19.      -11.91    -12.325  ]
+ [ 19.       -2.95852  10.2    ]]
+Volume mm³ original / smooth 1371.341 1394.512
+Clip X -15.3 bore 5.04, throat 4.16, axle 4.66, radial clearance 0.19 mm
+Clip X 15.3 bore 5.04, throat 4.16, axle 4.66, radial clearance 0.19 mm
+Outside detail zones, symmetric difference mm³ 7.9e-05
+Central flexure opening clear. Slot ends, locking bar and lip outside edit zones.
+0–90° in 1° steps. Hinge and 27 mm neighboring joint clear. Both catch contact volumes match V7 throughout. Retention and vertical lip capture present.
+Opposing stations checked on 30/80/120 and universal lid at 0,12,45,78,90°. Retrofit rail and catch use the same tested geometry.
+PETG_2x_V7.1.3mf passed, occupied bounds [[ 77.    120.165   0.   ]
+ [179.    135.835  20.928]]
+PETG_6x_V7.1.3mf passed, occupied bounds [[ 45.     96.165   0.   ]
+ [211.    159.835  20.928]]
+CAD checks only. Elastic force, printed fit and fatigue require physical trials.
