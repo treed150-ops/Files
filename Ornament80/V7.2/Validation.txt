@@ -1,0 +1,12 @@
+P2S PLA 0.4 / 0.16. Six separated closed solids, clearance for 5 mm brims. [[ 66.52441978 104.           0.        ]
+ [189.47558022 139.39677525  39.9857254 ]]
+A clip X -15.3 mm   throat 4.300   bore 5.040   ideal symmetric spread 0.180 per jaw
+A clip X +15.3 mm   throat 4.300   bore 5.040   ideal symmetric spread 0.180 per jaw
+A watertight, width 38. Retention interference present. Rail and adjacent joint clear 0–90° every 2°. Both catch contacts match V7.1.
+B clip X -15.3 mm   throat 4.400   bore 5.040   ideal symmetric spread 0.130 per jaw
+B clip X +15.3 mm   throat 4.400   bore 5.040   ideal symmetric spread 0.130 per jaw
+B watertight, width 38. Retention interference present. Rail and adjacent joint clear 0–90° every 2°. Both catch contacts match V7.1.
+C clip X -15.3 mm   throat 4.500   bore 5.040   ideal symmetric spread 0.080 per jaw
+C clip X +15.3 mm   throat 4.500   bore 5.040   ideal symmetric spread 0.080 per jaw
+C watertight, width 38. Retention interference present. Rail and adjacent joint clear 0–90° every 2°. Both catch contacts match V7.1.
+No physical testing. Rigid contact is a geometry check only. PLA stress, force, retention and cycle life remain unverified.
