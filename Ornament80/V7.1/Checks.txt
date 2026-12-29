@@ -1,0 +1,9 @@
+Bottom 30 [242.9 235.   30. ] 236.91 g solid equivalent
+Bottom 80 [242.9 232.9  80. ] 371.38 g solid equivalent
+Bottom 120 [242.9 232.9 120. ] 481.88 g solid equivalent
+Smooth [244.86 228.     9.  ] 582.45 g solid equivalent
+Underside and peripheral mating region through Z 3.19 unchanged. Two opposing paddles clear both lids at 0,6,12,45,78,90 degrees.
+30 both receivers clear 3 stackable bodies and both lids. Catch sweep clear at 0,12,45,78,90 degrees.
+80 both receivers clear 3 stackable bodies and both lids. Catch sweep clear at 0,12,45,78,90 degrees.
+120 both receivers clear 3 stackable bodies and both lids. Catch sweep clear at 0,12,45,78,90 degrees.
+CAD preview only. Intentional lip snap between closed and open excluded. No sliced, physical or load validation.
