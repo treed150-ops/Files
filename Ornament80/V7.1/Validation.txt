@@ -1,0 +1,41 @@
+Bottom 30 [242.9 235.   30. ] 236.91 g solid equivalent
+Bottom 80 [242.9 232.9  80. ] 371.38 g solid equivalent
+Bottom 120 [242.9 232.9 120. ] 481.88 g solid equivalent
+Smooth [244.86 228.     9.  ] 582.45 g solid equivalent
+Underside and peripheral mating region through Z 3.19 unchanged. Two opposing paddles clear both lids at 0,6,12,45,78,90 degrees.
+30 both receivers clear 3 stackable bodies and both lids. Catch sweep clear at 0,12,45,78,90 degrees.
+80 both receivers clear 3 stackable bodies and both lids. Catch sweep clear at 0,12,45,78,90 degrees.
+120 both receivers clear 3 stackable bodies and both lids. Catch sweep clear at 0,12,45,78,90 degrees.
+Finishing_Lid [244.86 228.     9.  ] True
+Flat exterior at bed, planar area 51962.32 mm²
+Universal_Lid [244.86 242.9   12.  ] True
+Smooth_S [38.    15.67  20.928] True
+Stackable_30 [244.86 235.    30.  ] True
+Bottom_30 [242.9 235.   30. ] True
+Stackable_80 [244.86 232.9   80.  ] True
+Bottom_80 [242.9 232.9  80. ] True
+Stackable_120 [244.86 232.9  120.  ] True
+Bottom_120 [242.9 232.9 120. ] True
+Single watertight volumes. V7 stackables, universal lid and smooth V7.1 latch byte identical.
+Articulation 0–90° by 1°. Adjacent 27 mm joint clear, contact volumes match Standard through both snap transitions. Locked lip capture confirmed.
+plates/04/PETG_Smooth_S_2x.3mf model margin 77.00 mm, disposable pads 0
+plates/04/PETG_Smooth_S_6x.3mf model margin 45.00 mm, disposable pads 0
+plates/04/PLA_Bottom_120.3mf model margin 6.55 mm, disposable pads 0
+plates/04/PLA_Bottom_30.3mf model margin 6.55 mm, disposable pads 0
+plates/04/PLA_Bottom_80.3mf model margin 6.55 mm, disposable pads 0
+plates/04/PLA_Finishing_Lid.3mf model margin 5.57 mm, disposable pads 0
+plates/04/PLA_Stackable_120.3mf model margin 5.10 mm, disposable pads 2
+plates/04/PLA_Stackable_30.3mf model margin 5.10 mm, disposable pads 2
+plates/04/PLA_Stackable_80.3mf model margin 5.10 mm, disposable pads 2
+plates/04/PLA_Universal_Lid.3mf model margin 5.10 mm, disposable pads 2
+plates/06/PETG_Smooth_S_2x.3mf model margin 77.00 mm, disposable pads 0
+plates/06/PETG_Smooth_S_6x.3mf model margin 45.00 mm, disposable pads 0
+plates/06/PLA_Bottom_120.3mf model margin 6.55 mm, disposable pads 0
+plates/06/PLA_Bottom_30.3mf model margin 6.55 mm, disposable pads 0
+plates/06/PLA_Bottom_80.3mf model margin 6.55 mm, disposable pads 0
+plates/06/PLA_Finishing_Lid.3mf model margin 5.57 mm, disposable pads 0
+plates/06/PLA_Stackable_120.3mf model margin 5.10 mm, disposable pads 2
+plates/06/PLA_Stackable_30.3mf model margin 5.10 mm, disposable pads 2
+plates/06/PLA_Stackable_80.3mf model margin 5.10 mm, disposable pads 2
+plates/06/PLA_Universal_Lid.3mf model margin 5.10 mm, disposable pads 2
+Geometry checks only. Bambu Studio toolpaths, adhesion, flex force and durability require separate verification.

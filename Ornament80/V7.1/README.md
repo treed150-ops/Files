@@ -1,42 +1,71 @@
-# Ornament80 V7.1 | Visual approval
+# Ornament80 V7.1 | Production collection
 
-[Six box options](Boxes.png) · [Both lids and smooth latch](Lids.png) · [Assembly and support detail](Assembly.png) · [CAD checks](Checks.txt)
+**Visual design approved. Physical approval pending.** The smooth PETG latch, flat finishing lid, full-size support foundations and repeated-cycle durability still need testing. No load rating has been established.
 
-The existing [V7 production set](../V7/Production/) and [smooth Standard latch](../V7/V7.1/) stay intact. This folder is the design review. New printable files are held for visual approval. Physical tests of the finishing lid and smooth latch are required before final approval.
+[0.4 mm projects](plates/04/) · [0.6 mm projects](plates/06/) · [Nine individual STLs](stl/) · [Toolpath estimates](Filament.md) · [Validation](Validation.txt)
 
-![Assembled design](images/Closed.png)
+![Completed stack](images/Closed.png)
 
-## Assembly
+## Choose a stack
 
-Start with a bottom box. Its upper catches remain on the left and right. Its lower rails and mounting pads are absent. The underside plug, walls, floor, ribs, divider guides and label pocket remain. A bottom box cannot lock onto a module below it.
+| Project name | Upper catches | Lower hinge rails | Use |
+|---|---|---|---|
+| PLA_Bottom_30, 80, 120 | Two | None | First box on a shelf |
+| PLA_Stackable_30, 80, 120 | Two | Two | Any box position |
+| PLA_Universal_Lid | Two, turned 90° | Two | Close a box and continue the stack |
+| PLA_Finishing_Lid | None | Two | Smooth terminal cover, 9 mm overall, 6 mm added when seated |
+| PETG_Smooth_S_2x or 6x | — | — | One pair per connection |
 
-Snap two smooth PETG paddles onto the lower rails of each stackable box and lid. Open both, align the sides, seat the plug and close over the catches below. Release the top seam first on shallow stacks. The universal lid can still take a box rotated a quarter turn above it. The smooth lid ends a stack.
+[Six box options](Boxes.png) · [Both lids and smooth latch](Lids.png) · [Assembly](Assembly.png) · [Support paths](Support.png)
 
-## Smooth lid proposal
+Use one bottom or stackable box at the base. Leave the lowest rails empty. Each higher box must be stackable. All rail and catch mounts are integral. Reuse V7 dividers of matching height and the original label. Body, lid, divider mount, intersection and label clearances remain 0.20, 0.10, 0.20, 0.20 and 0.35 mm per side, respectively. Insertion is 3 mm.
 
-The top is one continuous plane. The 9 mm section adds 6 mm when seated. Print top against a smooth compatible plate. Two 1.2 mm skins separated by 6.6 mm of sparse infill give bending stiffness without a solid slab. Start with 12% gyroid and three walls. Rails are recessed below the top plane. Check the support interface under both axles in this orientation. The original 3 mm insertion, 0.6 mm lead and 0.10 mm per-side lid fit remain. Body fit is 0.20 mm per side.
+With the thumb tab down, smooth side out and locking lip inward, press both C clips evenly onto each upper module's axle. Rotate open before seating the plug. Close both sides independently. To stack above a universal lid, turn the next box a quarter turn. Keep the finishing lid uppermost. Release the upper seam first on shallow stacks to leave room for fingers. Support the base when moving the stack.
 
-## Support trial
+## P2S print setup
 
-The deep box support failure was reported by the user. The cause has not been confirmed. Axle bottoms start 3.92 mm above the bed. They need local support even on the 120 mm body. The tall supports are under the upper catches. To isolate adhesion from a geometry problem, inspect the first layers and the interface under both ends before committing to another deep print.
+Open one 3MF **as a project** from the folder matching the installed nozzle. Each file contains one plate. Check machine, build surface, material and nozzle after import. Keep 100% scale, calibrated flow and zero extra XY compensation. Slice and inspect before printing. The project files are unsliced and contain no printer commands.
 
-* On stackable bodies, try one connected support base per rail, about 43 × 10.4 mm, with broad end pads and central support. Gold in the detail view represents removable material only. The illustration shows approximate support regions, not toolpaths. Keep the neighboring brim inside the bed. Avoid isolated tree tips. Bottom boxes eliminate this support entirely.
-* A permanent 45° ramp from the lower wall to the outer axle would need more rise than the space above the 3 mm mating zone allows. Supports under the rotating ends must come away to leave room for the C clips. Retain the integral center webs. Under upper catches use connected normal support with a broad base and two interface layers. Avoid permanent material beneath the locking ledge where the lip engages.
-* Proposed PLA profiles on P2S use 0.42 mm lines and 0.20 mm layers for 0.4, or 0.60 mm lines and 0.30 mm layers for 0.6. Use a one-layer support gap as a starting point. Center full-size models without a skirt or purge tower. Inspect support footprints in Preview. The 244.86 mm rail span leaves 5.57 mm on each side.
-* Keep PETG paddles tilted 45° as supplied. Start with the 0.4 profile, four walls, solid fill and a 4 mm brim. A 0.6 trial uses three walls and the same orientation. Keep supports out of the bore, throat and slot. Verify retention, free rotation, lock, release and repeated cycling with both box and lid.
-
-## Preliminary material budget
-
-Unsliced PLA estimates in grams. Thin bodies and original lid use CAD volume at 1.24 g/cm³. Supports and waste are excluded.
-
-| Height | Bottom | Stackable |
+| Setting | 0.4 mm | 0.6 mm |
 |---|---:|---:|
-| 30 | 237 | 240 |
-| 80 | 371 | 374 |
-| 120 | 482 | 485 |
+| Line width | 0.42 | 0.60 |
+| Layer and first layer | 0.20 | 0.30 |
+| Top and bottom layers each | 6 | 4 |
+| PLA walls / PETG walls | 3 / 4 | 3 / 3 |
+| Support contact gap | 0.20 | 0.30 |
+| Disposable pad thickness | 0.40 | 0.60 |
 
-Universal lid about 189 g. Smooth lid about 215–225 g using the proposed skins and infill, including an allowance for edges and rails. The 582 g solid equivalent in the geometry log is a reference volume only. Smooth PETG latch about 1.77 g each, 3.54 g per pair or 10.63 g for six.
+* **PLA bodies and universal lid** — Upright, 15% gyroid, no skirt, tower or model brim. Check the large flat footprint for adhesion. Keep tall catch supports connected, especially on the 120 mm versions. Preview the label pocket and the underside of the locking ledge. Trim only disposable material.
+* **Finishing lid** — Flat exterior down on a clean smooth PLA-compatible plate. The 9 mm section uses 1.2 mm skins and 12% gyroid. Inspect both hinge ends in the first millimeter. There is only 0.42 mm from bed to axle at the lowest point. Start with 0.4 mm for finer support control. Do not add a pad below this inverted rail. Wait for full cooling before lifting the lid.
+* **Smooth S** — Start with the 0.4 mm two-piece project and dry PETG. Use the supplied 45° tilt, 100% rectilinear infill and 4 mm brim. Normal supports at 37° with two interface layers. Support the projecting tab and clip shoulders. Use support blockers in Prepare if plastic would be trapped in a bore, throat or transverse flexure slot. Keep both C openings and the locking lip clean.
+* **PLA support settings** — Normal automatic, 32° threshold, 1.6 mm base spacing, three interface layers and 0.4 mm XY separation. Leave support on model surfaces enabled. Check that generated paths remain on the bed. Increase adhesion locally if needed.
 
-## Verification scope
+## Rail foundation check
 
-All 30 combinations of six receiving boxes with five upper modules passed nominal CAD seating checks. Both lid and box latch stations were sampled independently. Mesh checks used in-memory triangulations. Support reliability, actual print mass, warpage, finish, latch feel and durability need slicing and physical tests. No load rating.
+![Support cross-check](Support.png)
+
+After the reported lower support failure, the three stackable projects and upright universal lid include two disposable 43 × 8 mm first-layer pads, each two layers thick, spanning the full rail. These are disconnected shells deliberately grouped with the model in the project. Do not split, rearrange or delete them. The part STLs omit them. Bottom boxes have no rail to support. The finishing lid uses the inverted orientation above.
+
+The pads give the automatic supports a shared footprint under both axle ends. Step through Preview to confirm each pad sticks, support starts over it, both axle ends are covered and the rail is separated from support by a removable interface. Stop if a pad curls or the nozzle drags support. Remove the foot and supports together after cooling, bracing the rail. Never use the axle as a pry point. The support illustration in Assembly.png is schematic. Support.png uses reference toolpaths. The original failure cause is unconfirmed.
+
+## Acceptance before batch printing
+
+See [original latch measurements](Latch-reference.txt) for the byte-identical smooth paddle. Its 38 mm width, 5.04 mm bore and 4.16 mm throat mate with the 4.66 mm axles. The transverse opening is functional. Leave it clear.
+
+1. Inspect a pair for open slots and throats. Test clip seating, retention, rotation and release on an existing rail. Compare feel with the original S.
+2. Inspect the full-size finishing lid for flatness and seating without rocking. Confirm both catches retain with no corner lift. Test a box connection separately.
+3. Inspect the first full-size rail supports, especially on the deep box. Record nozzle, filament, settings and any defects. Exercise the empty stack repeatedly and check after an overnight closed dwell. Stop for whitening, cracks, binding, loss of capture or permanent set.
+
+## Rebuild in the repository
+
+The original [V7](../V7/Production/) and [smooth latch](../V7/V7.1/) inputs remain unchanged. Install the V7 Production source requirements. From Ornament80/V7.1 run the commands below. The optional scratch directory enables combined plate meshes for PrusaSlicer estimates. Use generated G-code only for measurement.
+
+```sh
+export PYTHONPATH="$PWD/../V7/Production/source:$PWD/../V7/V7.1"
+mkdir -p /tmp/slice71
+python3 source/release.py
+python3 source/check.py > Validation.txt
+(cd /tmp/slice71 && bash -s) < source/estimate.sh
+python3 source/toolpaths.py | python3 source/report.py > Filament.md
+python3 source/toolpaths.py draw
+```
