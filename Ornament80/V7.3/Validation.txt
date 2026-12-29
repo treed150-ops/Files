@@ -1,0 +1,20 @@
+P2S PLA 0.4 / 0.16. Six separated closed solids, clearance for 5 mm brims. [[ 66.52441978 104.           0.        ]
+ [189.47558022 139.3883934   39.9857254 ]]
+D clip X -15.3 mm   throat 4.350   bore 5.040   ideal symmetric spread 0.155 per jaw
+D clip X +15.3 mm   throat 4.350   bore 5.040   ideal symmetric spread 0.155 per jaw
+D lip nose Z -5.33 mm. Inward projection 2.85. No solid changes beyond lip. Clear at rest, captured at 0.34 mm lift, snap at 4°, free by 12°. Hinge and shallow neighbor clear through 90° sampled every 2°.
+E clip X -15.3 mm   throat 4.350   bore 5.040   ideal symmetric spread 0.155 per jaw
+E clip X +15.3 mm   throat 4.350   bore 5.040   ideal symmetric spread 0.155 per jaw
+E lip nose Z -5.58 mm. Inward projection 2.85. No solid changes beyond lip. Clear at rest, captured at 0.34 mm lift, snap at 4°, free by 12°. Hinge and shallow neighbor clear through 90° sampled every 2°.
+F clip X -15.3 mm   throat 4.350   bore 5.040   ideal symmetric spread 0.155 per jaw
+F clip X +15.3 mm   throat 4.350   bore 5.040   ideal symmetric spread 0.155 per jaw
+F lip nose Z -5.83 mm. Inward projection 2.85. No solid changes beyond lip. Clear at rest, captured at 0.34 mm lift, snap at 4°, free by 12°. Hinge and shallow neighbor clear through 90° sampled every 2°.
+Nominal center section, 0.1° increments. Relief means vertical translation needed to avoid overlap at that angle. No force prediction.
+V7.2 vertical clearance 0.170 mm, rigid snap contact 2.0–10.8°, peak downward relief 0.397 mm
+D simple shift vertical clearance 0.420 mm, rigid snap contact 3.3–9.1°, peak downward relief 0.146 mm
+D test geometry vertical clearance 0.290 mm, rigid snap contact 2.0–9.1°, peak downward relief 0.278 mm
+E simple shift vertical clearance 0.670 mm, rigid snap contact none, peak downward relief 0.000 mm
+E test geometry vertical clearance 0.290 mm, rigid snap contact 2.0–7.7°, peak downward relief 0.278 mm
+F simple shift vertical clearance 0.920 mm, rigid snap contact none, peak downward relief 0.000 mm
+F test geometry vertical clearance 0.290 mm, rigid snap contact 2.0–7.7°, peak downward relief 0.278 mm
+Physical retention, wobble, release, durability and offsets on actual hardware unknown.
