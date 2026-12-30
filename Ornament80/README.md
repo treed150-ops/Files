@@ -1,3 +1,16 @@
+# Ornament80 | Modular storage
+
+**[V7.4 PLA Variant D](V7.4/README.md) is the preferred latch** for V7 and V7.1 boxes, lids and retrofit hardware. It locked securely on the red universal lid and retrofit box without cracking on removal. Slight retrofit axle wobble is acceptable while retention stays secure. Repeated-cycle and overnight retention checks remain pending.
+
+Use the [V7.4 latch projects](V7.4/) in place of earlier PETG plates. Print two latches per joint.
+
+- [V7.1 bottom boxes, stackable boxes and lids](V7.1/README.md)
+- [V7 retrofit installation](V7/Production/Retrofit.md) and [divider sets](V7/Production/README.md)
+- [V7.3 engagement study](V7.3/README.md) and [V7.2 PLA trials](V7.2/README.md)
+
+<details>
+<summary>Historical V7 design and trial notes, including the original PETG recommendation</summary>
+
 # Ornament80 V7 • Physical latch trials
 
 **Visual design approved.** [Print the two V7 test plates and follow the illustrated guide](V7/README.md). Full-size production and retrofit mounts remain on hold. The [approved V4 release](archive/Ornament80_V4.zip) remains unchanged. [V6](archive/Ornament80_V6.zip) is archived. V7 uses a new snap-down paddle without the rotary cam, separate pin or key.
@@ -30,3 +43,5 @@ The 12 mm V4 lid carries paddles on the sides and catches on the perpendicular f
 - The [center section](V7/Lip.png) shows the closed engagement and about 0.4 mm of local vertical relief needed during release. Snap force, clip retention, long-term fatigue, bond strength and real print clearances remain untested. The latch is intended for storage, without a carrying or load rating.
 
 The latch must pass physical testing before production work begins.
+
+</details>

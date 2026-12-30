@@ -1,0 +1,8 @@
+Exact V7.3 D STL, one watertight volume. SHA-256 39d804eb960efbfe3636dcfc45bac47bb9fa92f39c1e309c34433113c3326ad6
+Print orientation envelope (mm) [26.9512  8.7768 39.9857]
+Original V7.3 settings SHA-256 c5185d58df33967f59feb5dbd8737b4b90cb5c809417019e5735f0583414dc7d
+PLA_D_2x_V7.4.3mf 2 exact copies, unchanged profile and orientation, zero tags. XY margin before brim 90.52 mm.
+PLA_D_4x_V7.4.3mf 4 exact copies, unchanged profile and orientation, zero tags. XY margin before brim 90.52 mm.
+PLA_D_6x_V7.4.3mf 6 exact copies, unchanged profile and orientation, zero tags. XY margin before brim 66.52 mm.
+PLA_D_12x_V7.4.3mf 12 exact copies, unchanged profile and orientation, zero tags. XY margin before brim 42.52 mm.
+P2S 256 mm cube. Geometry and saved project checks only. Verify generated supports in Preview.
