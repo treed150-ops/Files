@@ -1,0 +1,11 @@
+01_Deck 164.2 4h 3m 25s Success.
+02_Upper 34.34 1h 38m 13s Success.
+03_Lower 26.07 1h 7m 30s Success.
+nearest support extrusion endpoint to lower sleeve axis 39.297853434669946
+04_Posts 268.18 7h 6m 55s Success.
+05_Hardware 47.02 1h 42m 13s Success.
+objects 42 sparse paths only in [101, 102, 103, 104, 105, 106]
+06_Wall 13.08 30m 2s Success.
+Test_6clips 0.9 10m 44s Success.
+objects 6 sparse paths only in []
+including extra test clips 1003.01 29.955
